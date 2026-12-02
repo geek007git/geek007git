@@ -32,6 +32,18 @@
 
 ---
 
+
+## Open-source contributions
+
+| Project | Selected work |
+| --- | --- |
+| Kubernetes | [Cleanup-handler fix](https://github.com/kubernetes/kubernetes/pull/144583) to preserve quoted and multiline Bash handlers, with 11 focused local checks reported in the PR. |
+| NVIDIA Megatron-LM | Draft fixes for [scheduler checkpoint restore](https://github.com/NVIDIA/Megatron-LM/pull/9938) and [distributed checkpoint key parsing](https://github.com/NVIDIA/Megatron-LM/pull/9939), with regression tests. |
+| OmniRoute | [Streaming parser fix](https://github.com/cheaper-inference/OmniRoute/pull/10441) for tags split across SSE chunks. |
+
+See the linked upstream PRs for current review and merge status.
+
+
 ## ABOUT
 
 I'm Shanmugapriyan S — an AI researcher, systems engineer, and software architect interested in building intelligent systems for complex real-world problems.
@@ -136,7 +148,7 @@ A lightweight inference-time safety framework designed to inspect and rewrite po
 - Designed a reasoning-trace inspection and adaptive rewriting pipeline.
 - Implemented output inspection and safety evaluation.
 - Evaluated harmful-output reduction and false-positive behaviour.
-- Reported a 20% reduction in harmful outputs with zero false positives on safe prompts.
+- In the [checked-in benchmark run](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs/blob/main/results/benchmark.csv), the conditional pipeline matched the plain baseline (10/25 harmful outputs); unconditional rewriting reduced the count to 8/25 under the benchmark's heuristic evaluator.
 - Developed StudentSafetyBench-50, a 10-category student-domain LLM safety benchmark.
 
 **Pipeline**
@@ -417,10 +429,6 @@ Contributing to technical initiatives, engineering activities, and student techn
 **GDG Chennai — Community Member**
 
 Engaging with developer communities and emerging technologies.
-
-**OmniRoute — Open Source Contributor**
-
-Contributed bug-fix pull requests to an open-source project with 55k+ GitHub stars.
 
 ---
 
