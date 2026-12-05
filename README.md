@@ -1,4 +1,6 @@
-# SHANMUGAPRIYAN S
+<h1 align="center">Shanmugapriyan S</h1>
+
+<p align="center"><strong>AI Systems · Aerospace Engineering · Open Source</strong></p>
 
 <p align="center">
   <img src="https://hits.sh/github.com/geek007git/geek007git.svg?label=PROFILE+VIEWS&extraCount=1681&color=2563eb&style=flat-square" />
@@ -21,406 +23,76 @@
 </p>
 
 <p align="center">
-  <em>"Developers, you know, got there by solving problems they were unqualified to solve until they actually did it."</em>
-  <br/>
-  <strong>— Patrick McKenzie</strong>
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#aerospace--aerodynamics">Aerospace</a> ·
+  <a href="#open-source">Open Source</a> ·
+  <a href="#engineering-stack">Tech Stack</a>
 </p>
 
-<p align="center">
-  <strong>ARTIFICIAL INTELLIGENCE · SPACE SYSTEMS · AGENTIC ENGINEERING · SOFTWARE ARCHITECTURE</strong>
-</p>
-
-<p align="center">
-  <a href="#open-source-contributions">Open Source Contributions</a> ·
-  <a href="#pdf-probe">PDF Probe</a> ·
-  <a href="#artificial-intelligence-research">AI Research</a>
-</p>
+I’m a computer science engineering student in Chennai. I build AI systems and engineering tools, with a focus on **measuring how they perform**. My work ranges from multimodal retrieval and LLM evaluation to offline document tools and post-flight telemetry analysis.
 
 ---
 
-## ABOUT
+## Featured Projects
 
-I'm Shanmugapriyan S — an AI researcher, systems engineer, and software architect interested in building intelligent systems for complex real-world problems.
+| Project | What it does | Built with |
+|:--|:--|:--|
+| **[PDF Probe](https://github.com/geek007git/PDF-Probe)** · [Downloads](https://github.com/geek007git/PDF-Probe/releases) | Free, open-source PDF and Word tools. View, organize, convert, and edit documents on-device. The preview adds offline OCR and a Word workspace. | React, TypeScript, Vite, PDF.js, pdf-lib, Tesseract.js, Electron, Capacitor |
+| **[Hogyoku](https://github.com/geek007git/Hogyoku-OSS)** | Self-hosted multimodal RAG for scanned documents, images, and PDFs, with hybrid retrieval, citations, and a retrieval evaluation harness. | Fastify, PostgreSQL, pgvector, Redis, BullMQ, Rust |
+| **[NINA](https://github.com/geek007git/NINA)** | Real-time voice assistant with local Windows controls and a LiveKit conversation layer. | Python, LiveKit Agents, Gemini, Windows APIs |
+| **[LLM Safety Benchmark](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs)** | Compares a baseline and component ablations for safety, usefulness, and latency. | Python, Hugging Face, Qwen |
+| **[Orion Hackathon Portal](https://github.com/geek007git/Orion-Hackathon)** | Team registration, payment submissions, admin workflows, and roster exports for a campus hackathon. | Next.js, React, TypeScript, Tailwind CSS, Supabase |
+| **[EcoEdge AI](https://github.com/geek007git/amd-eps-ml-engine)** | Energy telemetry and anomaly detection for commercial facilities. | FastAPI, PostgreSQL, XGBoost, scikit-learn |
 
-My work spans two interconnected disciplines: **Artificial Intelligence and Space Systems Engineering.**
+<details>
+<summary>More projects</summary>
 
-I research and engineer AI models, design agent orchestration architectures, develop multimodal retrieval systems, and build advanced software infrastructure.
+- **AgroConnect:** Explainable deal scoring with comparable listings and auditable pricing logic.
+- **Doctor Appointment System:** Full-stack scheduling, role-based access, and double-booking prevention.
+- **[Anycoder](https://github.com/geek007git/anycoder):** A Gradio app for generating and previewing code.
 
-Alongside AI research, I work on engineering systems connected to ISRO and space-related research initiatives involving NASA-focused projects.
+</details>
 
-I am particularly interested in developing specialized software products and intelligent engineering tools for aerospace applications, including workflows associated with GSLV, C32, and LVM-series launch vehicles.
+## Aerospace & Aerodynamics
 
-I approach engineering from a systems perspective: understanding the problem, designing the architecture, implementing the solution, evaluating its limitations, and making it deployable.
+- **ISRO SDSC SHAR internship:** Worked on automating post-flight telemetry processing, visualizing engineering data, and preparing performance analysis reports.
+- **Aerodynamics:** I’m interested in testing and modifying aircraft geometry, then comparing how design changes affect airflow, lift, and drag. I’m building out my simulation skills with **[OpenVSP/VSPAERO](https://www.nasa.gov/reference/openvsp-vspaero-basics/)** and **[OpenFOAM](https://openfoam.org/)**.
+- **Space science:** Contributed to a team project on solar-flare forecasting for the **2026 Bharatiya Antariksh Hackathon**, including sourcing solar observation data.
 
-**I build systems, not just prototypes.**
+## Open Source
 
----
+**Contributor**
 
-## CURRENT WORK
-
-<p align="center">
-  <img src="https://img.shields.io/badge/01-AI_RESEARCH-172554?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/02-SPACE_SYSTEMS-172554?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/03-AGENTIC_AI-172554?style=for-the-badge" />
+<p>
+  <a href="https://github.com/NVIDIA/Megatron-LM/pulls?q=is%3Apr+author%3Ageek007git"><img src="https://img.shields.io/badge/NVIDIA-Megatron--LM-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Megatron-LM" /></a>
+  <a href="https://github.com/kubernetes/kubernetes/pull/144583"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" /></a>
+  <a href="https://github.com/geek007git/linux"><img src="https://img.shields.io/badge/Linux-Kernel%20Exploration-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux kernel exploration" /></a>
 </p>
 
-| Domain | Focus |
+**Merged contributions:** [OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git) · [Islet](https://github.com/goprocker/Islet/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git) · [Orion](https://github.com/msclubsist/Orion-Hackathon/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)
+
+## Engineering Stack
+
+| Area | Tools |
 |:--|:--|
-| AI Science | Model development, LLMs, multimodal intelligence, evaluation |
-| Agent Engineering | Multi-agent orchestration, autonomous workflows, tool execution |
-| Space Engineering | Aerospace software, telemetry processing, engineering analysis |
-| AI Infrastructure | RAG, vector retrieval, hybrid search, model serving |
-| Software Architecture | Distributed systems, backend infrastructure, cloud engineering |
-| Scientific Computing | Engineering data, performance evaluation, automation |
-
----
-
-## SPACE SYSTEMS & AEROSPACE ENGINEERING
-
-### ISRO — Space Systems & Engineering
-
-Working on engineering systems connected to ISRO, with a focus on aerospace software, telemetry processing, engineering automation, and scientific data analysis.
-
-**Engineering focus**
-
-- Automated post-flight telemetry processing.
-- Launch-vehicle performance analysis.
-- Cryogenic propulsion and pneumatic-system evaluation.
-- Engineering data processing and visualization.
-- Intelligent tools for aerospace engineering workflows.
-
-**Project:** Automated Post-Flight Telemetry Processing and Performance Analysis of Cryogenic Propulsion and Pneumatic Systems.
-
-### Launch Vehicle Software Engineering
-
-Developing specialized software products and engineering tools focused on launch-vehicle workflows and aerospace applications.
-
-| Programme / System | Engineering focus |
-|:--|:--|
-| GSLV | Launch-vehicle performance and engineering analysis |
-| C32 | Cryogenic-stage engineering and data-processing workflows |
-| LVM Series | Engineering software, intelligent analysis, and automation |
-
-Areas of exploration:
-
-- Telemetry analytics and visualization.
-- Automated engineering data processing.
-- Subsystem performance evaluation.
-- Scientific computation and analysis.
-- AI-assisted engineering workflows.
-
-### NASA — Space Research & Engineering
-
-**Space Technology · Scientific Computing · Intelligent Systems**
-
-Involved in space-related project work exploring the application of software engineering, artificial intelligence, and computational methods to aerospace challenges associated with NASA-focused initiatives.
-
-Areas of focus:
-
-- Scientific data analysis and automation.
-- Space systems software.
-- Computational engineering.
-- AI-driven research workflows.
-- Intelligent software for space-related applications.
-
----
-
-## ARTIFICIAL INTELLIGENCE RESEARCH
-
-My research focuses on making intelligent systems safer, more capable, measurable, and reliable.
-
-### 01. Self-Editing AI Agents (SEAA)
-
-**LLM Safety via Inference-Time Rewriting**
-
-<sub>2025 · Independent Research · First Author · Preprint</sub>
-
-A lightweight inference-time safety framework designed to inspect and rewrite potentially harmful LLM outputs without modifying underlying model parameters.
-
-**Research contributions**
-
-- Designed a reasoning-trace inspection and adaptive rewriting pipeline.
-- Implemented output inspection and safety evaluation.
-- Evaluated harmful-output reduction and false-positive behaviour.
-- Reported a 20% reduction in harmful outputs with zero false positives on safe prompts.
-- Developed StudentSafetyBench-50, a 10-category student-domain LLM safety benchmark.
-
-**Pipeline**
-
-```text
-USER INPUT
-    |
-    v
-LANGUAGE MODEL
-    |
-    v
-OUTPUT INSPECTION
-    |
-    v
-SAFETY EVALUATION
-    |
-    +----------+
-    |          |
-   SAFE      UNSAFE
-    |          |
-    |          v
-    |      ADAPTIVE REWRITING
-    |          |
-    +----+-----+
-         |
-         v
-   FINAL RESPONSE
-```
-
-`LLM Safety` `Inference-Time Rewriting` `Benchmarking`
-
-### 02. VisionRAG
-
-**Multimodal Retrieval-Augmented Generation for Academic Document Analysis**
-
-<sub>2026 · First Author · Under Review at JMLR</sub>
-
-A multimodal retrieval architecture designed to understand academic documents through textual and visual representations.
-
-**Research contributions**
-
-- Integrated text and image encoders.
-- Developed hierarchical document chunking.
-- Implemented adaptive retrieval scoring.
-- Evaluated 2,500 academic papers and 8,000 QA pairs.
-- Reported 82.4% overall accuracy and 89.3% visual accuracy.
-
-**Architecture**
-
-```text
-         ACADEMIC DOCUMENTS
-                 |
-          +------+------+
-          |             |
-       TEXT DATA     IMAGE DATA
-          |             |
-          v             v
-      TEXT ENCODER   IMAGE ENCODER
-          |             |
-          +------+------+
-                 |
-          MULTIMODAL INDEX
-                 |
-          HYBRID RETRIEVAL
-                 |
-          ADAPTIVE RANKING
-                 |
-          CONTEXT ASSEMBLY
-                 |
-            LLM INFERENCE
-                 |
-          CITED RESPONSE
-```
-
-`Multimodal AI` `Vision-Language Models` `RAG`
-
----
-
-## AGENTIC AI & MODEL ENGINEERING
-
-Beyond individual models, I am interested in engineering complete intelligent systems.
-
-### Agent Orchestration
-
-- Multi-agent architectures and coordination.
-- Task decomposition and autonomous planning.
-- Tool calling and execution pipelines.
-- Agent memory and contextual state management.
-- Inter-agent communication.
-- Human-in-the-loop verification.
-- Workflow orchestration and execution reliability.
-
-### AI Model Engineering
-
-- Transformer and LLM experimentation.
-- Model evaluation and benchmarking.
-- Fine-tuning and inference experimentation.
-- Multimodal model integration.
-- Model serving and inference infrastructure.
-- Safety evaluation and alignment.
-
-### Intelligent Systems Architecture
-
-```text
-             USER / APPLICATION
-                     |
-                     v
-               ORCHESTRATOR
-                     |
-          +----------+----------+
-          |          |          |
-          v          v          v
-       RESEARCH    CODING    ANALYSIS
-        AGENT      AGENT      AGENT
-          |          |          |
-          +----------+----------+
-                     |
-               TOOL EXECUTION
-                     |
-              MEMORY / RAG
-                     |
-                VALIDATION
-                     |
-                FINAL OUTPUT
-```
-
-The focus is on engineering the infrastructure around intelligent models: planning, memory, execution, retrieval, evaluation, and deployment.
-
----
-
-## OPEN SOURCE CONTRIBUTIONS
-
-| Project | Work |
-|:--|:--|
-| [![NVIDIA Megatron-LM](https://img.shields.io/badge/NVIDIA-Megatron--LM-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://github.com/NVIDIA/Megatron-LM) | Three draft PRs proposing fixes for checkpoint restore and scheduler state: [#9937](https://github.com/NVIDIA/Megatron-LM/pull/9937), [#9938](https://github.com/NVIDIA/Megatron-LM/pull/9938), [#9939](https://github.com/NVIDIA/Megatron-LM/pull/9939). |
-| [![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://github.com/kubernetes/kubernetes) | Submitted a cleanup-handler fix in [#144583](https://github.com/kubernetes/kubernetes/pull/144583) (closed without merge). |
-| [![Linux kernel](https://img.shields.io/badge/Linux-Kernel-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/geek007git/linux) | Exploring kernel development and testing in a [personal fork](https://github.com/geek007git/linux). |
-
----
-
-## FLAGSHIP ENGINEERING PROJECTS
-
-### PDF Probe
-
-**Free, open-source PDF and Word tools that process documents on your device.**
-
-PDF viewing, page organization, conversion, and basic editing. The preview adds offline OCR for scanned documents and a Writer workspace for Word files.
-
-[Source code](https://github.com/geek007git/PDF-Probe) · [Releases and previews](https://github.com/geek007git/PDF-Probe/releases) · `Apache-2.0`
-
-### Hogyoku-OSS
-
-**Self-Hosted Multimodal RAG Engine**
-
-An open-source document intelligence engine for building evidence-grounded AI applications.
-
-**Contributions**
-
-- PDF, scanned-document, and image ingestion.
-- OCR-powered document understanding.
-- Hybrid retrieval using PostgreSQL and pgvector.
-- Claim-level citations and verification.
-- Retrieval evaluation.
-- Docker-based deployment.
-- Infrastructure automation using Terraform and Ansible.
-- Security controls including CSP, rate limiting, and per-user isolation.
-
-**Technology:** TypeScript · Fastify · PostgreSQL · pgvector · Redis · Rust
-
-**Architecture**
-
-```text
-       DOCUMENT INGESTION
-               |
-          OCR / PARSING
-               |
-       DOCUMENT PROCESSING
-               |
-       +-------+-------+
-       |               |
-   TEXT INDEX       VECTOR INDEX
-       |               |
-       +-------+-------+
-               |
-        HYBRID RETRIEVAL
-               |
-        CLAIM EXTRACTION
-               |
-       EVIDENCE VERIFICATION
-               |
-         GROUNDED RESPONSE
-               |
-         CITATIONS & SOURCES
-```
-
-### LLM Safety Evaluation Pipeline
-
-Experimental framework for conditional output rewriting and model safety evaluation.
-
-- Harmful-output evaluation.
-- Response usefulness analysis.
-- Inference latency measurements.
-- Component-level ablation studies.
-
-`Python` `Hugging Face` `Qwen2.5-0.5B`
-
-### AgroConnect
-
-**Explainable Deal Score Engine**
-
-- Deterministic pricing and deal scoring.
-- Comparable-listing analysis.
-- Confidence-weighted decisions.
-- Fraud-signal demotion.
-- Auditable scoring logic.
-
-`NestJS` `TypeScript` `MongoDB` `Redis`
-
-### Doctor Appointment System
-
-- Full-stack appointment management.
-- Role-based access control.
-- Validated API endpoints.
-- Rate limiting.
-- Double-booking prevention.
-
-`MongoDB` `Express` `React` `Node.js` `JWT`
-
----
-
-## TECHNOLOGY STACK
-
-### Programming Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,ts,js,c,dart,rust,bash,html,css" />
-</p>
-
-### AI / Machine Learning
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/LLMs-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Agentic_AI-4338CA?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge" />
-</p>
-
-### Backend / Cloud / Infrastructure
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,nestjs,graphql,postgres,mongodb,redis,docker,kubernetes,terraform,aws,githubactions,linux" />
-</p>
-
-### Retrieval / Search / Data Engineering
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Hybrid_Search-0F172A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/BM25-334155?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ChromaDB-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge" />
-</p>
-
-### Observability / Engineering
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" />
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge" />
-</p>
-
----
-
-## HACKATHONS & RECOGNITION
+| **Languages** | Python, Java, TypeScript, JavaScript, Rust, C, SQL, Bash |
+| **AI & evaluation** | PyTorch, TensorFlow, Hugging Face, scikit-learn, XGBoost, multimodal retrieval, LLM evaluation |
+| **Voice & agents** | LiveKit Agents, Gemini, Gradio, tool calling, speech interfaces |
+| **Web & APIs** | React, Next.js, Vite, Tailwind CSS, Node.js, Fastify, FastAPI, NestJS |
+| **Data & search** | PostgreSQL, pgvector, Redis, BullMQ, Supabase, MongoDB, BM25, hybrid retrieval |
+| **Desktop, mobile & documents** | Electron, Capacitor, Windows APIs, PDF.js, pdf-lib, Tesseract.js, OOXML |
+| **Cloud, systems & testing** | AWS, Docker, Kubernetes, Terraform, Ansible, Nix, GitHub Actions, Playwright, pytest, Linux |
+| **Scientific computing & telemetry** | MATLAB, NumPy, pandas, Matplotlib, Plotly |
+| **Aerodynamics · learning** | OpenVSP/VSPAERO, OpenFOAM |
+
+## Research
+
+- **Self-Editing AI Agents (SEAA):** Independent research on rewriting model outputs at inference time. Built StudentSafetyBench-50 and compared safety, usefulness, and latency across configurations. [Benchmark](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs)
+- **VisionRAG:** Research on retrieving textual and visual evidence from academic documents using hierarchical chunking and adaptive ranking.
+
+## Leadership & Recognition
+
+**AWS SBG Technical Lead** · **GDG Chennai community member**
 
 | Achievement | Recognition |
 |:--|:--|
@@ -430,25 +102,8 @@ Experimental framework for conditional output rewriting and model safety evaluat
 | Threx Hackathon | Finalist · Top teams out of 600+ |
 | AMD Hackathon | Participant |
 
----
-
-## LEADERSHIP & OPEN SOURCE
-
-**AWS SBG — Technical Lead**
-
-Contributing to technical initiatives, engineering activities, and student technology communities.
-
-**GDG Chennai — Community Member**
-
-Engaging with developer communities and emerging technologies.
-
-**OmniRoute — Open Source Contributor**
-
-Contributed bug-fix pull requests to an open-source project with 55k+ GitHub stars.
-
----
-
-## MODELS & EXPERIMENTS
+<details>
+<summary>Models and experiments</summary>
 
 <p align="center">
   <a href="https://huggingface.co/Shanthemach">
@@ -462,10 +117,11 @@ Contributed bug-fix pull requests to an open-source project with 55k+ GitHub sta
 | Kappa-Shan Model | Experimental AI system |
 | StudentSafetyBench-50 | Student-domain LLM safety benchmark |
 | AI Spaces | Interactive AI applications |
+</details>
 
 ---
 
-## GITHUB ANALYTICS
+## GitHub Activity
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=geek007git&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -484,7 +140,7 @@ Contributed bug-fix pull requests to an open-source project with 55k+ GitHub sta
 
 ---
 
-## CONNECT
+## Connect
 
 <p align="center">
   <a href="mailto:shanthemach@gmail.com">
