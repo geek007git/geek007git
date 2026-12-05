@@ -28,12 +28,13 @@
   <a href="#featured-projects">Projects</a> ·
   <a href="#aerospace--aerodynamics">Aerospace</a> ·
   <a href="#open-source">Open Source</a> ·
-  <a href="#engineering-stack">Tech Stack</a>
+  <a href="#engineering-stack">Tech Stack</a> ·
+  <a href="#contribution-signal">Contribution Signal</a>
 </p>
 
 **B.E. Computer Science and Engineering · Sathyabama Institute of Science and Technology · Class of 2028**
 
-I build AI systems that cite their evidence, document tools that work offline, and engineering software that makes complex data easier to interpret. I’m building this portfolio while still in college.
+I’m still in college. I build AI systems that show their evidence, document tools that work offline, and engineering software that makes difficult data useful. Where I can, I publish the code, the tests, and the results.
 
 | Experience | Releases | Open source |
 |:--|:--|:--|
@@ -241,7 +242,16 @@ flowchart LR
 
 ---
 
-## GitHub Activity
+## Contribution Signal
+
+<p align="center">
+  <a href="https://github.com/geek007git#contributions"><img src="assets/contribution-signal.svg" width="960" alt="GitHub activity: 502 contributions across 68 active days, snapshot through December 5, 2026." /></a>
+</p>
+
+<p align="center"><sub>Snapshot from GitHub’s contribution calendar · <a href="https://github.com/geek007git#contributions">View live activity</a></sub></p>
+
+<details>
+<summary>Activity cards &amp; animated snake</summary>
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=geek007git&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -252,11 +262,11 @@ flowchart LR
   <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=geek007git&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-### Contribution Graph
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/geek007git/geek007git/output/github-snake.svg" alt="GitHub contribution graph" />
+  <img src="https://raw.githubusercontent.com/geek007git/geek007git/output/github-snake.svg" alt="Animated contribution snake" />
 </p>
+
+</details>
 
 ---
 
