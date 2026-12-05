@@ -1,9 +1,7 @@
 <h1 align="center">Shanmugapriyan S</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20Systems-4338CA?style=flat-square" alt="AI Systems" />
-  <img src="https://img.shields.io/badge/Aerospace%20Engineering-0369A1?style=flat-square" alt="Aerospace Engineering" />
-  <img src="https://img.shields.io/badge/Open%20Source-047857?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Open Source" />
+  <img src="assets/engineering-portfolio.svg" alt="Built to be tested. AI systems, aerospace engineering, and open source." width="960" />
 </p>
 
 <p align="center">
@@ -33,7 +31,13 @@
   <a href="#engineering-stack">Tech Stack</a>
 </p>
 
-I’m a computer science engineering student in Chennai. I build AI systems and engineering tools, with a focus on **measuring how they perform**. My work ranges from multimodal retrieval and LLM evaluation to offline document tools and post-flight telemetry analysis.
+**B.E. Computer Science and Engineering · Sathyabama Institute of Science and Technology · Class of 2028**
+
+I build AI systems that cite their evidence, document tools that work offline, and engineering software that makes complex data easier to interpret. I’m building this portfolio while still in college.
+
+| Experience | Releases | Open source |
+|:--|:--|:--|
+| **ISRO SDSC SHAR** · post-flight telemetry internship | **[PDF Probe](https://github.com/geek007git/PDF-Probe/releases)** · 28 document operations in the preview | **[OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · 6 authored PRs merged |
 
 ---
 
@@ -46,6 +50,7 @@ I’m a computer science engineering student in Chennai. I build AI systems and 
 | **[NINA](https://github.com/geek007git/NINA)** | Real-time voice assistant with local Windows controls and a LiveKit conversation layer. | Python, LiveKit Agents, Gemini, Windows APIs |
 | **[LLM Safety Benchmark](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs)** | Compares a baseline and component ablations for safety, usefulness, and latency. | Python, Hugging Face, Qwen |
 | **[Orion Hackathon Portal](https://github.com/geek007git/Orion-Hackathon)** | Team registration, payment submissions, admin workflows, and roster exports for a campus hackathon. | Next.js, React, TypeScript, Tailwind CSS, Supabase |
+| **[Fine-Tuning from Zero](https://github.com/geek007git/fine-tuning-from-zero)** | An open course and reproducible labs for training, evaluating, and debugging language-model adaptations. | Python, full fine-tuning, LoRA, leakage checks |
 | **[EcoEdge AI](https://github.com/geek007git/amd-eps-ml-engine)** | Energy telemetry and anomaly detection for commercial facilities. | FastAPI, PostgreSQL, XGBoost, scikit-learn |
 
 <details>
@@ -72,7 +77,7 @@ flowchart LR
 
 ## Aerospace & Aerodynamics
 
-- **ISRO SDSC SHAR internship:** Worked on automating post-flight telemetry processing, visualizing engineering data, and preparing performance analysis reports.
+- **ISRO SDSC SHAR internship:** Co-developed a post-flight telemetry processing pipeline in a two-person team and authored the internship report.
 - **Aerodynamics:** I’m interested in testing and modifying aircraft geometry, then comparing how design changes affect airflow, lift, and drag. I’m building out my simulation skills with **[OpenVSP/VSPAERO](https://www.nasa.gov/reference/openvsp-vspaero-basics/)** and **[OpenFOAM](https://openfoam.org/)**.
 - **Space science:** Contributed to a team project on solar-flare forecasting for the **2026 Bharatiya Antariksh Hackathon**, including sourcing solar observation data.
 
@@ -83,8 +88,10 @@ flowchart LR
 <p>
   <a href="https://github.com/NVIDIA/Megatron-LM/pulls?q=is%3Apr+author%3Ageek007git"><img src="https://img.shields.io/badge/NVIDIA-Megatron--LM-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Megatron-LM" /></a>
   <a href="https://github.com/kubernetes/kubernetes/pull/144583"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" /></a>
-  <a href="https://github.com/geek007git/linux"><img src="https://img.shields.io/badge/Linux-Kernel%20Exploration-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux kernel exploration" /></a>
+  <a href="https://lists.openwall.net/linux-kernel/2026/11/07/445"><img src="https://img.shields.io/badge/Linux-Kernel-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux kernel: submitted upstream patch" /></a>
 </p>
+
+**[Linux kernel](https://lists.openwall.net/linux-kernel/2026/11/07/445):** Submitted a signed-off GNU Make jobserver error-handling fix with a regression test to the Linux kernel mailing list.
 
 **Merged contributions:** [OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git) · [Islet](https://github.com/goprocker/Islet/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git) · [Orion](https://github.com/msclubsist/Orion-Hackathon/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)
 
@@ -197,12 +204,15 @@ flowchart LR
 
 ## Research
 
-- **Self-Editing AI Agents (SEAA):** Independent research on rewriting model outputs at inference time. Built StudentSafetyBench-50 and compared safety, usefulness, and latency across configurations. [Benchmark](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs)
-- **VisionRAG:** Research on retrieving textual and visual evidence from academic documents using hierarchical chunking and adaptive ranking.
+| Study | What I measured |
+|:--|:--|
+| **VisionRAG** · First author, under review | Multimodal retrieval for academic documents. My evaluation reports **82.4% overall accuracy** and **89.3% on visual questions** across a dataset of **2,500 papers and 8,000 QA pairs**. |
+| **[Self-Editing AI Agents](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs)** · Independent preprint | Compared **four configurations on 50 prompts** and measured safety, usefulness, and latency separately. Released the benchmark and ablation code. |
+| **Energy Demand Forecasting** | A Random Forest reached **0.9613 test R²** on building electricity data using chronological splits and comparisons with persistence and Ridge baselines. The forecasts fed a campus carbon-impact simulator. |
 
 ## Leadership & Recognition
 
-**AWS SBG Technical Lead** · **GDG Chennai community member**
+**AWS Student Builder Group Technical Lead** · **GDG Chennai AI/ML community contributor** · **Sathyabama peer tutor**
 
 | Achievement | Recognition |
 |:--|:--|
