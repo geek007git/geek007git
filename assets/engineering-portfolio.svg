@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-labelledby="title desc">
-<title id="title">Built to be tested.</title><desc id="desc">A charcoal and brass profile banner for Shan's engineering portfolio.</desc>
+<title id="title">Built to be tested.</title><desc id="desc">A charcoal and brass banner with a geometric bat signal for Shan's engineering portfolio.</desc>
 <defs>
   <linearGradient id="ground" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0c0e11"/><stop offset="1" stop-color="#191c21"/></linearGradient>
   <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c6a264" stroke-opacity=".09"/></pattern>
@@ -8,8 +8,8 @@
 <rect x="1" y="1" width="958" height="194" rx="15" fill="url(#grid)" stroke="#c6a264" stroke-opacity=".52"/>
 <path d="M43 43h38m-38 0v28 M43 153h38m-38 0v-28 M917 43h-38m38 0v28 M917 153h-38m38 0v-28" fill="none" stroke="#c6a264" stroke-opacity=".68"/>
 <g fill="none" stroke="#c6a264" stroke-opacity=".34"><circle cx="821" cy="98" r="56"/><circle cx="821" cy="98" r="40"/><circle cx="821" cy="98" r="22"/><path d="M747 98h148m-74-74v148M782 137l78-78M782 59l78 78"/></g>
-<circle cx="821" cy="98" r="5" fill="#e4c788"/>
-<text x="70" y="62" fill="#e4c788" font-size="14" letter-spacing="2.7" font-family="monospace">ENGINEERING PORTFOLIO / CHENNAI</text>
+<path d="M0 14Q13 18 22 13L25 18L27 8L31 13H35L39 8L41 18L44 13Q53 18 66 14Q53 22 48 29Q38 25 33 35Q28 25 18 29Q13 22 0 14Z" transform="translate(788 80)" fill="#e4c788"/>
+<text x="70" y="62" fill="#e4c788" font-size="14" letter-spacing="2.7" font-family="monospace">AFTER DARK / ENGINEERING PORTFOLIO</text>
 <text x="70" y="113" fill="#f5f1e8" font-size="46" font-weight="bold" font-family="Georgia,serif">Built to be tested.</text>
 <text x="72" y="144" fill="#c4c8ce" font-size="15" font-family="system-ui,sans-serif">AI systems  /  aerospace engineering  /  open source</text>
 </svg>
