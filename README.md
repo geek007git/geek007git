@@ -1,6 +1,10 @@
 <h1 align="center">Shanmugapriyan S</h1>
 
-<p align="center"><strong>AI Systems · Aerospace Engineering · Open Source</strong></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20Systems-4338CA?style=flat-square" alt="AI Systems" />
+  <img src="https://img.shields.io/badge/Aerospace%20Engineering-0369A1?style=flat-square" alt="Aerospace Engineering" />
+  <img src="https://img.shields.io/badge/Open%20Source-047857?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Open Source" />
+</p>
 
 <p align="center">
   <img src="https://hits.sh/github.com/geek007git/geek007git.svg?label=PROFILE+VIEWS&extraCount=1681&color=2563eb&style=flat-square" />
@@ -53,6 +57,19 @@ I’m a computer science engineering student in Chennai. I build AI systems and 
 
 </details>
 
+<details>
+<summary>Behind the build: Hogyoku’s document-to-answer pipeline</summary>
+
+```mermaid
+flowchart LR
+    A["PDFs · scans · images"] --> B["Parse / OCR"]
+    B --> C["Hybrid retrieval"]
+    C --> D["Evidence verification"]
+    D --> E["Answer with citations"]
+```
+
+</details>
+
 ## Aerospace & Aerodynamics
 
 - **ISRO SDSC SHAR internship:** Worked on automating post-flight telemetry processing, visualizing engineering data, and preparing performance analysis reports.
@@ -73,17 +90,110 @@ I’m a computer science engineering student in Chennai. I build AI systems and 
 
 ## Engineering Stack
 
-| Area | Tools |
-|:--|:--|
-| **Languages** | Python, Java, TypeScript, JavaScript, Rust, C, SQL, Bash |
-| **AI & evaluation** | PyTorch, TensorFlow, Hugging Face, scikit-learn, XGBoost, multimodal retrieval, LLM evaluation |
-| **Voice & agents** | LiveKit Agents, Gemini, Gradio, tool calling, speech interfaces |
-| **Web & APIs** | React, Next.js, Vite, Tailwind CSS, Node.js, Fastify, FastAPI, NestJS |
-| **Data & search** | PostgreSQL, pgvector, Redis, BullMQ, Supabase, MongoDB, BM25, hybrid retrieval |
-| **Desktop, mobile & documents** | Electron, Capacitor, Windows APIs, PDF.js, pdf-lib, Tesseract.js, OOXML |
-| **Cloud, systems & testing** | AWS, Docker, Kubernetes, Terraform, Ansible, Nix, GitHub Actions, Playwright, pytest, Linux |
-| **Scientific computing & telemetry** | MATLAB, NumPy, pandas, Matplotlib, Plotly |
-| **Aerodynamics · learning** | OpenVSP/VSPAERO, OpenFOAM |
+### 01 · Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,java,ts,js,rust,c,bash&amp;perline=7" alt="Python · Java · TypeScript · JavaScript · Rust · C · Bash · SQL" />
+  <br />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
+  <br />
+  <sub>Python · Java · TypeScript · JavaScript · Rust · C · Bash · SQL</sub>
+</p>
+
+### 02 · Machine Learning & Evaluation
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&amp;perline=7" alt="PyTorch · TensorFlow · scikit-learn · Hugging Face · XGBoost · multimodal retrieval · LLM evaluation" />
+  <br />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/XGBoost-1A365D?style=flat-square" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/LLM%20Evaluation-4338CA?style=flat-square" alt="LLM Evaluation" />
+  <br />
+  <sub>PyTorch · TensorFlow · scikit-learn · Hugging Face · XGBoost · multimodal retrieval · LLM evaluation</sub>
+</p>
+
+### 03 · Voice & Agents
+
+<p>
+  <img src="https://img.shields.io/badge/LiveKit%20Agents-111827?style=flat-square&amp;logo=livekit&amp;logoColor=white" alt="LiveKit Agents" />
+  <img src="https://img.shields.io/badge/Gemini-3364FF?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&amp;logo=gradio&amp;logoColor=white" alt="Gradio" />
+  <img src="https://img.shields.io/badge/Tool%20Calling-4338CA?style=flat-square" alt="Tool Calling" />
+  <br />
+  <sub>LiveKit Agents · Gemini · Gradio · tool calling · speech interfaces</sub>
+</p>
+
+### 04 · Web & APIs
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,fastapi,nestjs&amp;perline=7" alt="React · Next.js · Vite · Tailwind CSS · Node.js · FastAPI · NestJS · Fastify" />
+  <br />
+  <img src="https://img.shields.io/badge/Fastify-202020?style=flat-square&amp;logo=fastify&amp;logoColor=white" alt="Fastify" />
+  <br />
+  <sub>React · Next.js · Vite · Tailwind CSS · Node.js · FastAPI · NestJS · Fastify</sub>
+</p>
+
+### 05 · Data & Retrieval
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,supabase,mongodb&amp;perline=7" alt="PostgreSQL · Redis · Supabase · MongoDB · pgvector · BullMQ · BM25 · hybrid retrieval" />
+  <br />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="pgvector" />
+  <img src="https://img.shields.io/badge/BullMQ-B91C1C?style=flat-square&amp;logo=redis&amp;logoColor=white" alt="BullMQ" />
+  <img src="https://img.shields.io/badge/BM25-475569?style=flat-square" alt="BM25" />
+  <img src="https://img.shields.io/badge/Hybrid%20Retrieval-2563EB?style=flat-square" alt="Hybrid Retrieval" />
+  <br />
+  <sub>PostgreSQL · Redis · Supabase · MongoDB · pgvector · BullMQ · BM25 · hybrid retrieval</sub>
+</p>
+
+### 06 · Desktop, Mobile & Documents
+
+<p>
+  <img src="https://skillicons.dev/icons?i=electron&amp;perline=7" alt="Electron · Capacitor · Windows APIs · PDF.js · pdf-lib · Tesseract.js · OOXML" />
+  <br />
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&amp;logo=capacitor&amp;logoColor=white" alt="Capacitor" />
+  <img src="https://img.shields.io/badge/Windows%20APIs-0078D4?style=flat-square" alt="Windows APIs" />
+  <img src="https://img.shields.io/badge/PDF.js-B91C1C?style=flat-square" alt="PDF.js" />
+  <img src="https://img.shields.io/badge/pdf-lib-B91C1C?style=flat-square" alt="pdf-lib" />
+  <img src="https://img.shields.io/badge/Tesseract.js-1D4ED8?style=flat-square" alt="Tesseract.js" />
+  <img src="https://img.shields.io/badge/OOXML-166534?style=flat-square" alt="OOXML" />
+  <br />
+  <sub>Electron · Capacitor · Windows APIs · PDF.js · pdf-lib · Tesseract.js · OOXML</sub>
+</p>
+
+### 07 · Cloud, Systems & Testing
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,nix,linux&amp;perline=7" alt="AWS · Docker · Kubernetes · Terraform · Ansible · Nix · Linux · GitHub Actions · Playwright · pytest" />
+  <br />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Playwright-137C43?style=flat-square&amp;logo=playwright&amp;logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="pytest" />
+  <br />
+  <sub>AWS · Docker · Kubernetes · Terraform · Ansible · Nix · Linux · GitHub Actions · Playwright · pytest</sub>
+</p>
+
+### 08 · Scientific Computing & Telemetry
+
+<p>
+  <img src="https://skillicons.dev/icons?i=matlab&amp;perline=7" alt="MATLAB · NumPy · pandas · Matplotlib · Plotly" />
+  <br />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/Matplotlib-115E8A?style=flat-square" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&amp;logo=plotly&amp;logoColor=white" alt="Plotly" />
+  <br />
+  <sub>MATLAB · NumPy · pandas · Matplotlib · Plotly</sub>
+</p>
+
+### 09 · Aerodynamics / Learning
+
+<p>
+  <img src="https://img.shields.io/badge/OpenVSP%20%2F%20VSPAERO-0E7490?style=flat-square" alt="OpenVSP / VSPAERO" />
+  <img src="https://img.shields.io/badge/OpenFOAM-1D4ED8?style=flat-square" alt="OpenFOAM" />
+  <br />
+  <sub>OpenVSP/VSPAERO · OpenFOAM</sub>
+</p>
 
 ## Research
 
