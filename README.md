@@ -30,6 +30,12 @@
   <strong>ARTIFICIAL INTELLIGENCE · SPACE SYSTEMS · AGENTIC ENGINEERING · SOFTWARE ARCHITECTURE</strong>
 </p>
 
+<p align="center">
+  <a href="#open-source-contributions">Open Source Contributions</a> ·
+  <a href="#pdf-probe">PDF Probe</a> ·
+  <a href="#artificial-intelligence-research">AI Research</a>
+</p>
+
 ---
 
 ## ABOUT
@@ -267,7 +273,25 @@ The focus is on engineering the infrastructure around intelligent models: planni
 
 ---
 
+## OPEN SOURCE CONTRIBUTIONS
+
+| Project | Work |
+|:--|:--|
+| [![NVIDIA Megatron-LM](https://img.shields.io/badge/NVIDIA-Megatron--LM-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://github.com/NVIDIA/Megatron-LM) | Three draft PRs proposing fixes for checkpoint restore and scheduler state: [#9937](https://github.com/NVIDIA/Megatron-LM/pull/9937), [#9938](https://github.com/NVIDIA/Megatron-LM/pull/9938), [#9939](https://github.com/NVIDIA/Megatron-LM/pull/9939). |
+| [![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://github.com/kubernetes/kubernetes) | Submitted a cleanup-handler fix in [#144583](https://github.com/kubernetes/kubernetes/pull/144583) (closed without merge). |
+| [![Linux kernel](https://img.shields.io/badge/Linux-Kernel-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/geek007git/linux) | Exploring kernel development and testing in a [personal fork](https://github.com/geek007git/linux). |
+
+---
+
 ## FLAGSHIP ENGINEERING PROJECTS
+
+### PDF Probe
+
+**Free, open-source PDF and Word tools that process documents on your device.**
+
+PDF viewing, page organization, conversion, and basic editing. The preview adds offline OCR for scanned documents and a Writer workspace for Word files.
+
+[Source code](https://github.com/geek007git/PDF-Probe) · [Releases and previews](https://github.com/geek007git/PDF-Probe/releases) · `Apache-2.0`
 
 ### Hogyoku-OSS
 
