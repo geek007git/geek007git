@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" role="img" aria-labelledby="t d">
+<title id="t">Selected systems</title><desc id="d">PDF Probe keeps document processing on device, Hogyoku links answers to sources, and NINA handles real-time voice actions on Windows.</desc>
+<rect width="880" height="270" rx="16" fill="#141920"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="27" y="36" fill="#f3f0e9" font-size="23" font-weight="700">Three systems, three engineering constraints</text>
+<text x="27" y="59" fill="#b0b9c4" font-size="14">What each system must preserve from input to output.</text>
+<g fill="#1c242e" stroke="#303a46"><rect x="27" y="81" width="260" height="161" rx="8"/><rect x="310" y="81" width="260" height="161" rx="8"/><rect x="593" y="81" width="260" height="161" rx="8"/></g>
+<g fill="#93d8d0" font-family="Consolas,monospace" font-size="13" font-weight="700">
+<text x="43" y="110">01  /  LOCALITY</text><text x="326" y="110">02  /  TRACEABILITY</text><text x="609" y="110">03  /  INTERACTION</text>
+</g>
+<g fill="#f3f0e9" font-size="30" font-weight="700"><text x="43" y="151">PDF Probe</text><text x="326" y="151">Hogyoku</text><text x="609" y="151">NINA</text></g>
+<g fill="#b0b9c4" font-size="16">
+<text x="43" y="184">Files stay on-device.</text><text x="326" y="184">Answers cite their sources.</text><text x="609" y="184">Voice drives Windows actions.</text>
+</g>
+<g fill="#e9b776" font-family="Consolas,monospace" font-size="13"><text x="43" y="218">FILE → OCR / EDIT → FILE</text><text x="326" y="218">QUERY → RETRIEVE → CITE</text><text x="609" y="218">SPEECH → AGENT → ACTION</text></g>
+</g></svg>

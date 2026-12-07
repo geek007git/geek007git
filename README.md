@@ -4,14 +4,9 @@ Computer science undergraduate at Sathyabama Institute of Science and Technology
 
 [Projects](#selected-projects) · [Research](#research--engineering) · [Open source](#open-source) · [Activity](#contribution-record) · [LinkedIn](https://linkedin.com/in/shanmugapriyan2007)
 
-<img src="assets/portfolio/identity.svg" width="880" alt="Engineering portfolio. Make it work. Make it verifiable." />
-
 ## Selected Projects
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/portfolio/system-flows-compact.svg" />
-  <img src="assets/portfolio/system-flows.svg" width="880" alt="PDF Probe edits files on-device. Hogyoku retrieves evidence for cited answers. NINA connects speech to Windows actions." />
-</picture>
+<img src="assets/dashboard/project-matrix.svg" width="880" alt="Project matrix: PDF Probe ships offline document tools; Hogyoku builds cited answers from retrieved evidence; NINA turns live speech into local Windows actions." />
 
 **[PDF Probe](https://github.com/geek007git/PDF-Probe)** · [Releases](https://github.com/geek007git/PDF-Probe/releases)  
 An on-device PDF and Word toolkit. The preview includes offline OCR and a Word workspace. <sub>TypeScript · React · Electron · PDF.js</sub>
@@ -58,9 +53,11 @@ A real-time voice assistant that can execute local Windows actions. <sub>Python 
 
 ## Contribution Record
 
-<a href="https://github.com/geek007git#contributions"><img src="assets/portfolio/activity.svg" width="880" alt="520 GitHub contributions across 69 active days. Daily heatmap and weekly totals through December 7, 2026." /></a>
+<img src="assets/dashboard/activity.svg" width="880" alt="GitHub activity dashboard: 365-day total and active days, 30-day activity bars, and a seven-day rolling average." />
 
-<sub>Snapshot through Dec 7, 2026 · <a href="https://github.com/geek007git#contributions">Live GitHub calendar</a></sub>
+[Live GitHub calendar](https://github.com/geek007git#contributions) · [Daily data](assets/dashboard/activity.json) · [Method and refresh](docs/ACTIVITY-METHOD.md)
+
+<sub>Daily count c(t) is the number of contributions visible in GitHub’s public calendar. The rolling rate averages the last seven days; it is not a count of commits or a benchmark of engineering performance.</sub>
 
 <details>
 <summary>Engineering stack</summary>
@@ -76,6 +73,6 @@ A real-time voice assistant that can execute local Windows actions. <sub>Python 
 
 ---
 
-[Hugging Face](https://huggingface.co/Shanthemach) · [Email](mailto:shanthemach@gmail.com) · [Layout and design notes](docs/README-DESIGN.md)
+[Hugging Face](https://huggingface.co/Shanthemach) · [Email](mailto:shanthemach@gmail.com) · [Layout starter](docs/starter/)
 
 <img src="https://hits.sh/github.com/geek007git/geek007git.svg?label=PROFILE+VIEWS&amp;extraCount=1681&amp;color=525148&amp;style=flat-square" alt="Profile views counter" />
