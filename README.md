@@ -1,65 +1,67 @@
 # Shanmugapriyan S
 
-Computer science undergraduate at Sathyabama Institute of Science and Technology, class of 2028. I build local-first software and AI systems that show their evidence. At ISRO SDSC SHAR, I worked on post-flight telemetry processing.
+I build software that shows its work: document tools that keep files on your machine, search systems that cite the page, and evaluation code that makes it possible to check the result. I’m a computer science undergraduate at Sathyabama, class of 2028. I previously worked on post-flight telemetry processing at ISRO SDSC SHAR.
 
-[Projects](#selected-projects) · [Research](#research--engineering) · [Metrics](#project--research-metrics) · [Open source](#open-source) · [Toolkit](#engineering-toolkit) · [Activity](#contribution-record) · [LinkedIn](https://linkedin.com/in/shanmugapriyan2007)
+[Projects](#projects) · [Research](#research) · [Open source](#open-source) · [Résumé](#résumé) · [Activity](#github-activity) · [Email](mailto:shanthemach@gmail.com)
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/dashboard/summary-compact.svg" />
   <img src="assets/dashboard/summary.svg" width="880" alt="GitHub activity summary with 365-day totals and twelve 30-day contribution periods. Open Contribution Record for data and methods." />
 </picture>
 
-## Selected Projects
+> “Every project starts with ‘this should take an hour.’ That’s usually the first bug.”
 
-<img src="assets/dashboard/project-matrix.svg" width="880" alt="Project matrix: PDF Probe ships offline document tools; Hogyoku builds cited answers from retrieved evidence; NINA turns live speech into local Windows actions." />
+## Projects
 
-**[PDF Probe](https://github.com/geek007git/PDF-Probe)** · [Releases](https://github.com/geek007git/PDF-Probe/releases)  
-An on-device PDF and Word toolkit. The preview includes offline OCR and a Word workspace. <sub>TypeScript · React · Electron · PDF.js</sub>
+<img src="assets/portfolio/workbench.svg" width="880" alt="Project workflows: PDF Probe edits or OCRs files locally; Hogyoku retrieves evidence and cites it; NINA converts speech into local Windows actions." />
 
-**[Hogyoku](https://github.com/geek007git/Hogyoku-OSS)**  
-Self-hosted search across PDFs, scans, and images. Combines text and vector retrieval so answers can cite their source documents. <sub>Fastify · PostgreSQL/pgvector · Redis · BullMQ</sub>
-
-**[NINA](https://github.com/geek007git/NINA)**  
-A real-time voice assistant that can execute local Windows actions. <sub>Python · LiveKit Agents · Windows APIs</sub>
-
-## Research & Engineering
-
-- **[StudentSafetyBench](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs):** LLM evaluation with an [offline scorer](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs/tree/research/offline-reproducibility) that separates unsafe compliance, over-refusal, usefulness, and latency.
-- **VisionRAG:** Multimodal retrieval and question answering over academic papers, with separate evaluation for visual questions.
-- **[Energy Demand Forecasting](https://github.com/geek007git/srm-ml):** Compares models on building electricity data using chronological splits and simple baselines.
-- **Aerospace:** Co-developed an ISRO SDSC SHAR post-flight telemetry pipeline in a two-person team and authored the internship report. I’m also learning to compare aircraft geometry against lift and drag estimates with [OpenVSP/VSPAERO](https://www.nasa.gov/reference/openvsp-vspaero-basics/) and [OpenFOAM](https://openfoam.org/).
+| Project | What I built | Where to look |
+| :--- | :--- | :--- |
+| **[PDF Probe](https://github.com/geek007git/PDF-Probe)** | An offline PDF and Word toolkit. The preview has 28 document operations and OCR in 10 languages. Background workers keep document operations off the UI thread. | [Releases](https://github.com/geek007git/PDF-Probe/releases) |
+| **[Hogyoku](https://github.com/geek007git/Hogyoku-OSS)** | Self-hosted multimodal search for PDFs, scans, and images. The system retrieves passages, checks claims against evidence, and abstains when it doesn’t have enough evidence. | [Repository](https://github.com/geek007git/Hogyoku-OSS) |
+| **[NINA](https://github.com/geek007git/NINA)** | A real-time voice assistant with local Windows actions. | [Repository](https://github.com/geek007git/NINA) |
+| **[Energy Demand Forecasting](https://github.com/geek007git/srm-ml)** | Next-hour electricity forecasting with time-ordered evaluation and two baselines. | [Evaluation](https://github.com/geek007git/srm-ml#machine-learning-model) |
+| **JanSetu** | Team hackathon prototype that turned Hindi and English Telegram voice notes into structured form entries using Gemini and Selenium. | Team prototype |
 
 <details>
-<summary>Open engineering labs and other builds</summary>
+<summary>PDF Probe in use: two preview screens</summary>
 
-- **[Agentic RAG Systems Lab](https://github.com/geek007git/PROD-RAG-COURSE-by-shan):** Eight modules, from paper ingestion to a research assistant with citations.
-- **[LLM Fine-Tuning &amp; Evaluation Lab](https://github.com/geek007git/fine-tuning-from-zero):** Full fine-tuning, LoRA, and fixed-test-set comparisons with leakage checks.
-- **[Anycoder](https://github.com/geek007git/anycoder):** Code generation and preview in Gradio.
-- **[EcoEdge AI](https://github.com/geek007git/amd-eps-ml-engine):** Energy telemetry and anomaly detection for commercial facilities.
+<img src="https://raw.githubusercontent.com/geek007git/PDF-Probe/v0.2.0-rc.5/docs/images/mobile-home.png" width="158" alt="PDF Probe mobile home with file picker and tool catalogue" />
+<img src="https://raw.githubusercontent.com/geek007git/PDF-Probe/v0.2.0-rc.5/docs/images/mobile-ocr-dark.png" width="158" alt="PDF Probe OCR workspace in dark mode" />
+
+[Mobile preview and test notes](https://github.com/geek007git/PDF-Probe/blob/v0.2.0-rc.5/docs/MOBILE-UI.md). The project’s Dec 7 quality notes report 34 unit checks and 25 installed-Chrome browser checks. These aren’t physical-device tests.
 
 </details>
 
-## Project & Research Metrics
+## Research
+
+- **VisionRAG** · First-author manuscript on multimodal question answering for academic documents. Combines visual representations and hierarchical retrieval, with visual questions reported as a separate evaluation slice.
+- **[Self-Editing AI Agents / StudentSafetyBench](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs)** · First-author preprint and a 50-prompt benchmark. It compares four configurations and tracks harmfulness, usefulness, and latency separately. The [offline scorer](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs/tree/research/offline-reproducibility) distinguishes unsafe compliance from unnecessary refusals.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/dashboard/project-evidence-compact.svg" />
   <img src="assets/dashboard/project-evidence.svg" width="880" alt="Project metrics and held-out electricity forecasting comparison. The same numbers and links are listed below." />
 </picture>
 
-| Evidence | What the number measures |
+<details>
+<summary>Metrics, sources, and what was measured</summary>
+
+| Evidence | Measurement |
 | :--- | :--- |
-| [PDF Probe preview](https://github.com/geek007git/PDF-Probe#readme) | **28** document operations · **10** offline OCR languages |
-| [StudentSafetyBench](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs) | **50** prompts · **10** categories · **4** configurations. This describes the evaluation scope, not a safety improvement. |
-| [Agentic RAG Systems Lab](https://github.com/geek007git/PROD-RAG-COURSE-by-shan) | **8** modules, from paper ingestion to cited answers |
-| [OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git) | **6** authored PRs merged as of December 7, 2026 |
-| [Electricity forecast](https://github.com/geek007git/srm-ml#machine-learning-model) | **6,384** eligible hours, **958** held out chronologically. Test R²: persistence **0.8882**, Ridge **0.9264**, Random Forest **0.9613**. Forest RMSE: **5.02 kWh**. Results apply to one building and period. |
+| [PDF Probe](https://github.com/geek007git/PDF-Probe#readme) | 28 preview operations; 10 offline OCR languages |
+| [StudentSafetyBench](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs) | 50 prompts, 10 categories, 4 configurations. Benchmark scope, not a safety result. |
+| [Agentic RAG Systems Lab](https://github.com/geek007git/PROD-RAG-COURSE-by-shan) | 8 modules, from ingestion to answers with citations |
+| [Electricity forecast](https://github.com/geek007git/srm-ml#machine-learning-model) | 6,384 eligible hours, 958 held out chronologically. Test R²: persistence 0.8882, Ridge 0.9264, Random Forest 0.9613. Forest RMSE: 5.02 kWh. This is one building and one period. |
+
+</details>
 
 ## Open Source
 
-**Selected merges**  
-- **OmniRoute:** [#12122](https://github.com/cheaper-inference/OmniRoute/pull/12122) preserves provider state during bulk imports; [#12117](https://github.com/cheaper-inference/OmniRoute/pull/12117) restores guardrail logging. [All merged PRs](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)
-- **Islet:** [#415](https://github.com/goprocker/Islet/pull/415) improves fuzzy search ranking; [#154](https://github.com/goprocker/Islet/pull/154) adds Codex approvals. [All merged PRs](https://github.com/goprocker/Islet/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)
-- **Orion:** [#8](https://github.com/msclubsist/Orion-Hackathon/pull/8) fixes admin CSV export. [All merged PRs](https://github.com/msclubsist/Orion-Hackathon/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)
+<img src="assets/portfolio/merged-work.svg" width="880" alt="23 authored PRs merged across three repositories as of December 7, 2026: 12 Orion, 6 OmniRoute, 5 Islet." />
+
+- **[OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · Provider state on bulk import [#12122](https://github.com/cheaper-inference/OmniRoute/pull/12122) and guardrail logging [#12117](https://github.com/cheaper-inference/OmniRoute/pull/12117).
+- **[Islet](https://github.com/goprocker/Islet/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · Fuzzy search ranking [#415](https://github.com/goprocker/Islet/pull/415) and Codex approvals [#154](https://github.com/goprocker/Islet/pull/154).
+- **[Orion](https://github.com/msclubsist/Orion-Hackathon/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · Campus hackathon infrastructure, including the admin roster export fix [#8](https://github.com/msclubsist/Orion-Hackathon/pull/8).
 
 **Upstream submissions**
 
@@ -71,35 +73,37 @@ A real-time voice assistant that can execute local Windows actions. <sub>Python 
 
 **NVIDIA Megatron-LM:** [#9937](https://github.com/NVIDIA/Megatron-LM/pull/9937), [#9938](https://github.com/NVIDIA/Megatron-LM/pull/9938), [#9939](https://github.com/NVIDIA/Megatron-LM/pull/9939) (drafts) · **Kubernetes:** [#144583](https://github.com/kubernetes/kubernetes/pull/144583) (closed, not merged) · **Linux kernel:** [GNU Make jobserver patch](https://lists.openwall.net/linux-kernel/2026/11/07/445) (submitted)
 
-## Engineering Toolkit
+> “I’m going to become the King of the Pirates!”  
+> [Monkey D. Luffy, *One Piece*](https://one-piece.com/news/o20220411_13783/index.html). Meanwhile, I’m still looking for the One Piece in `node_modules`.
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/dashboard/toolkit-compact.svg" />
-  <img src="assets/dashboard/toolkit.svg" width="880" alt="Toolkit: Claude Code and Codex for AI coding; OmniRoute for model routing; VS Code, Git, GitHub and Linux/WSL for development; pytest, Playwright and GitHub Actions for testing and CI; Docker, Kubernetes, Terraform and AWS for infrastructure; Hugging Face, Gemini, PyTorch and pgvector for model and data work." />
-</picture>
+## Résumé
 
-**AI coding:** [Claude Code](https://code.claude.com/docs/en/overview) · [Codex](https://openai.com/codex/). **Model routing:** [OmniRoute](https://github.com/cheaper-inference/OmniRoute), where I’ve also contributed fixes.
+[Résumé in Markdown](RESUME.md) · [Email](mailto:shanthemach@gmail.com)
 
-**Exploring next**
+**ISRO SDSC SHAR · Intern, September–October 2026**  
+Co-developed a Python pipeline with one teammate to automate post-flight telemetry processing and authored the internship report.
+
+**Sathyabama Institute of Science and Technology · B.E. Computer Science & Engineering, expected 2028**  
+Technical Lead, AWS Student Builder Group. Smart India Hackathon 2025 finalist, Threx finalist, Google GenAI 2025 regional participant, and India Book of Records event participant.
+
+**Open-source labs I authored**
+- **[Agentic RAG Systems Lab](https://github.com/geek007git/PROD-RAG-COURSE-by-shan):** Eight modules with notebooks and checkpoints covering OpenSearch hybrid retrieval, Redis caching, Langfuse traces, and LangGraph query rewriting.
+- **[LLM Fine-Tuning & Evaluation Lab](https://github.com/geek007git/fine-tuning-from-zero):** Full fine-tuning and LoRA, with leakage audits, fixed test sets, and dataset and model cards.
+
+**Engineering tools**  
+Python, TypeScript, Rust, Java, C, SQL · PyTorch, Transformers, OpenSearch, pgvector · Git, VS Code, Linux/WSL, Docker, Kubernetes, AWS, Terraform, GitHub Actions · pytest, Playwright · MATLAB, NumPy, pandas, OpenVSP/VSPAERO, OpenFOAM.
+
+<details>
+<summary>Coding assistants and a few tools I’m trying</summary>
+
+I use [Codex](https://openai.com/codex/) and [Claude Code](https://code.claude.com/docs/en/overview) for coding assistance. [OmniRoute](https://github.com/cheaper-inference/OmniRoute) is for model routing, not code generation.
 
 - **Coding agents:** [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/overview) for issue-to-PR workflows · [Cursor](https://cursor.com/product) for agent-assisted editing · [OpenCode](https://opencode.ai/docs/providers/) for comparing model providers.
 - **Research &amp; performance:** [OpenTelemetry](https://opentelemetry.io/docs/what-is-opentelemetry/) for request traces · [MLflow](https://mlflow.org/docs/latest/ml/tracking/) for experiment tracking.
 
-<details>
-<summary>Languages, frameworks, and scientific tools</summary>
-
-| Area | Stack |
-| :--- | :--- |
-| Languages | <img src="assets/atlas/languages.svg" width="172" alt="Python, Java, TypeScript, Rust, C, and Bash" /> · SQL |
-| Applied ML | PyTorch · TensorFlow · scikit-learn · Hugging Face · Gemini |
-| Apps &amp; APIs | React · Vite · Electron · Fastify · LiveKit Agents |
-| Data &amp; retrieval | PostgreSQL · pgvector · Redis · BullMQ · Supabase |
-| Scientific computing | MATLAB · NumPy · pandas · Matplotlib · Plotly |
-| Aerodynamics | OpenVSP/VSPAERO · OpenFOAM |
-
 </details>
 
-## Contribution Record
+## GitHub Activity
 
 <img src="assets/dashboard/activity.svg" width="880" alt="GitHub activity dashboard: 365-day total and active days, 30-day activity bars, and a seven-day rolling average." />
 
@@ -107,8 +111,10 @@ A real-time voice assistant that can execute local Windows actions. <sub>Python 
 
 <sub>Daily count c(t) is the number of contributions visible in GitHub’s public calendar. The rolling rate averages the last seven days; it is not a count of commits or a benchmark of engineering performance.</sub>
 
+> “The Bat-Signal is just an alert with excellent branding.”
+
 ---
 
-[Hugging Face](https://huggingface.co/Shanthemach) · [Email](mailto:shanthemach@gmail.com) · [Layout starter](docs/starter/)
+[Email](mailto:shanthemach@gmail.com) · [Hugging Face](https://huggingface.co/Shanthemach) · [Layout starter](docs/starter/)
 
 <img src="https://hits.sh/github.com/geek007git/geek007git.svg?label=PROFILE+VIEWS&amp;extraCount=1681&amp;color=525148&amp;style=flat-square" alt="Profile views counter" />
