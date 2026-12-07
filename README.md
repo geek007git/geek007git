@@ -2,7 +2,7 @@
 
 Computer science undergraduate at Sathyabama Institute of Science and Technology, class of 2028. I build local-first software and AI systems that show their evidence. At ISRO SDSC SHAR, I worked on post-flight telemetry processing.
 
-[Projects](#selected-projects) · [Research](#research--engineering) · [Open source](#open-source) · [Toolkit](#engineering-toolkit) · [Activity](#contribution-record) · [LinkedIn](https://linkedin.com/in/shanmugapriyan2007)
+[Projects](#selected-projects) · [Research](#research--engineering) · [Metrics](#project--research-metrics) · [Open source](#open-source) · [Toolkit](#engineering-toolkit) · [Activity](#contribution-record) · [LinkedIn](https://linkedin.com/in/shanmugapriyan2007)
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/dashboard/summary-compact.svg" />
@@ -38,6 +38,21 @@ A real-time voice assistant that can execute local Windows actions. <sub>Python 
 - **[EcoEdge AI](https://github.com/geek007git/amd-eps-ml-engine):** Energy telemetry and anomaly detection for commercial facilities.
 
 </details>
+
+## Project & Research Metrics
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/dashboard/project-evidence-compact.svg" />
+  <img src="assets/dashboard/project-evidence.svg" width="880" alt="Project metrics and held-out electricity forecasting comparison. The same numbers and links are listed below." />
+</picture>
+
+| Evidence | What the number measures |
+| :--- | :--- |
+| [PDF Probe preview](https://github.com/geek007git/PDF-Probe#readme) | **28** document operations · **10** offline OCR languages |
+| [StudentSafetyBench](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs) | **50** prompts · **10** categories · **4** configurations. This describes the evaluation scope, not a safety improvement. |
+| [Agentic RAG Systems Lab](https://github.com/geek007git/PROD-RAG-COURSE-by-shan) | **8** modules, from paper ingestion to cited answers |
+| [OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git) | **6** authored PRs merged as of December 7, 2026 |
+| [Electricity forecast](https://github.com/geek007git/srm-ml#machine-learning-model) | **6,384** eligible hours, **958** held out chronologically. Test R²: persistence **0.8882**, Ridge **0.9264**, Random Forest **0.9613**. Forest RMSE: **5.02 kWh**. Results apply to one building and period. |
 
 ## Open Source
 
