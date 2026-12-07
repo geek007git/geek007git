@@ -1,7 +1,7 @@
 import unittest
 from datetime import date,timedelta
 from xml.etree import ElementTree as ET
-from profile_dashboard import Calendar, chart, stats, window
+from profile_dashboard import Calendar, chart, profile_summary, stats, window
 
 END=date(2026,12,7)
 DAYS=[END-timedelta(days=364-i) for i in range(365)]
@@ -40,6 +40,16 @@ class DashboardTests(unittest.TestCase):
         root=ET.fromstring(chart(DAYS,data))
         line=next(i for i in root if i.tag.endswith("polyline"))
         self.assertTrue(all(190<=float(p.split(",")[1])<=295 for p in line.attrib["points"].split()))
+
+    def test_profile_summary_layouts_and_known_total(self):
+        data=[0]*5+[2]*360
+        for compact in (False,True):
+            svg=profile_summary(DAYS,data,"example",compact)
+            root=ET.fromstring(svg)
+            self.assertEqual(root.attrib["width"],"438" if compact else "880")
+            self.assertIn("720 contributions",svg)
+            self.assertIn("twelve equal 30-day buckets",svg)
+            self.assertIn("Dec 07",svg)
 
 if __name__=="__main__":
     unittest.main()

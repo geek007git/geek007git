@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="286" viewBox="0 0 880 286" role="img" aria-labelledby="title desc">
+<title id="title">GitHub profile activity summary</title>
+<desc id="desc">523 contributions and 69 active days across the last 365 days. The area chart has twelve equal 30-day buckets through 2026-12-07 UTC.</desc>
+<defs><linearGradient id="area" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#82d8bf" stop-opacity=".83"/><stop offset="1" stop-color="#82d8bf" stop-opacity=".07"/></linearGradient></defs>
+<rect x="0" y="0" width="880" height="286" rx="14" fill="#101419" stroke="none"/>
+<rect x="1" y="1" width="878" height="39" rx="13" fill="#1c242c" stroke="none"/>
+<circle cx="19" cy="20" r="3" fill="#df8179"/>
+<circle cx="32" cy="20" r="3" fill="#e0ba7d"/>
+<circle cx="45" cy="20" r="3" fill="#90dfc9"/>
+<text x="68" y="24" fill="#f2f3f5" font-family="Consolas,monospace" font-size="12" font-weight="650" text-anchor="start">geek007git $ profile</text>
+<text x="864" y="24" fill="#b0bac3" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="end">2026-12-07 UTC</text>
+<text x="25" y="85" fill="#f2f3f5" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start">Shanmugapriyan S</text>
+<text x="26" y="111" fill="#90dfc9" font-family="Consolas,monospace" font-size="12" font-weight="700" text-anchor="start">GITHUB ACTIVITY  /  365 DAYS</text>
+<text x="26" y="151" fill="#b0bac3" font-family="Consolas,monospace" font-size="13" font-weight="500" text-anchor="start">Contributions</text>
+<text x="333" y="151" fill="#f2f3f5" font-family="Consolas,monospace" font-size="19" font-weight="700" text-anchor="end">523</text>
+<path d="M26 162H333" fill="none" stroke="#2c363f" stroke-width="1" stroke-linejoin="round"/>
+<text x="26" y="184" fill="#b0bac3" font-family="Consolas,monospace" font-size="13" font-weight="500" text-anchor="start">Days with activity</text>
+<text x="333" y="184" fill="#f2f3f5" font-family="Consolas,monospace" font-size="19" font-weight="700" text-anchor="end">69</text>
+<path d="M26 195H333" fill="none" stroke="#2c363f" stroke-width="1" stroke-linejoin="round"/>
+<text x="26" y="217" fill="#b0bac3" font-family="Consolas,monospace" font-size="13" font-weight="500" text-anchor="start">Contributions/day · 7d</text>
+<text x="333" y="217" fill="#f2f3f5" font-family="Consolas,monospace" font-size="19" font-weight="700" text-anchor="end">10.14</text>
+<path d="M26 228H333" fill="none" stroke="#2c363f" stroke-width="1" stroke-linejoin="round"/>
+<path d="M364 65V255" fill="none" stroke="#2c363f" stroke-width="1" stroke-linejoin="round"/>
+<text x="411" y="72" fill="#90dfc9" font-family="Consolas,monospace" font-size="13" font-weight="700" text-anchor="start">CONTRIBUTION TREND</text>
+<text x="822" y="72" fill="#b0bac3" font-family="Consolas,monospace" font-size="11" font-weight="500" text-anchor="end">per 30-day period</text>
+<path d="M411 227.0H822" fill="none" stroke="#2c363f" stroke-width="1" stroke-linejoin="round"/>
+<text x="831" y="231.0" fill="#b0bac3" font-family="Consolas,monospace" font-size="10" font-weight="500" text-anchor="start">0</text>
+<path d="M411 196.0H822" fill="none" stroke="#2c363f" stroke-width="1" stroke-linejoin="round"/>
+<text x="831" y="200.0" fill="#b0bac3" font-family="Consolas,monospace" font-size="10" font-weight="500" text-anchor="start">56</text>
+<path d="M411 165.0H822" fill="none" stroke="#2c363f" stroke-width="1" stroke-linejoin="round"/>
+<text x="831" y="169.0" fill="#b0bac3" font-family="Consolas,monospace" font-size="10" font-weight="500" text-anchor="start">112</text>
+<path d="M411 134.0H822" fill="none" stroke="#2c363f" stroke-width="1" stroke-linejoin="round"/>
+<text x="831" y="138.0" fill="#b0bac3" font-family="Consolas,monospace" font-size="10" font-weight="500" text-anchor="start">168</text>
+<path d="M411 103.0H822" fill="none" stroke="#2c363f" stroke-width="1" stroke-linejoin="round"/>
+<text x="831" y="107.0" fill="#b0bac3" font-family="Consolas,monospace" font-size="10" font-weight="500" text-anchor="start">224</text>
+<path d="M411 227 L411.00,225.34 448.36,214.27 485.73,214.82 523.09,224.23 560.45,221.46 597.82,224.79 635.18,205.41 672.55,219.80 709.91,103.00 747.27,217.59 784.64,209.29 822.00,154.48 L822 227 Z" fill="url(#area)" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<path d="M411.00,225.34 448.36,214.27 485.73,214.82 523.09,224.23 560.45,221.46 597.82,224.79 635.18,205.41 672.55,219.80 709.91,103.00 747.27,217.59 784.64,209.29 822.00,154.48" fill="none" stroke="#90dfc9" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="411.00" cy="225.34" r="3" fill="#90dfc9"/>
+<text x="411.0" y="245" fill="#b0bac3" font-family="Consolas,monospace" font-size="10" font-weight="500" text-anchor="middle">Jan 11</text>
+<circle cx="523.09" cy="224.23" r="3" fill="#90dfc9"/>
+<text x="523.1" y="245" fill="#b0bac3" font-family="Consolas,monospace" font-size="10" font-weight="500" text-anchor="middle">Apr 11</text>
+<circle cx="635.18" cy="205.41" r="3" fill="#90dfc9"/>
+<text x="635.2" y="245" fill="#b0bac3" font-family="Consolas,monospace" font-size="10" font-weight="500" text-anchor="middle">Jul 10</text>
+<circle cx="747.27" cy="217.59" r="3" fill="#90dfc9"/>
+<text x="747.3" y="245" fill="#b0bac3" font-family="Consolas,monospace" font-size="10" font-weight="500" text-anchor="middle">Oct 08</text>
+<circle cx="822.00" cy="154.48" r="3" fill="#90dfc9"/>
+<text x="822.0" y="245" fill="#b0bac3" font-family="Consolas,monospace" font-size="10" font-weight="500" text-anchor="middle">Dec 07</text>
+<text x="411" y="272" fill="#b0bac3" font-family="Consolas,monospace" font-size="10" font-weight="500" text-anchor="start">12 × 30 days · current UTC day may be partial</text>
+</svg>

@@ -4,6 +4,11 @@ Computer science undergraduate at Sathyabama Institute of Science and Technology
 
 [Projects](#selected-projects) · [Research](#research--engineering) · [Open source](#open-source) · [Toolkit](#engineering-toolkit) · [Activity](#contribution-record) · [LinkedIn](https://linkedin.com/in/shanmugapriyan2007)
 
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/dashboard/summary-compact.svg" />
+  <img src="assets/dashboard/summary.svg" width="880" alt="GitHub activity summary with 365-day totals and twelve 30-day contribution periods. Open Contribution Record for data and methods." />
+</picture>
+
 ## Selected Projects
 
 <img src="assets/dashboard/project-matrix.svg" width="880" alt="Project matrix: PDF Probe ships offline document tools; Hogyoku builds cited answers from retrieved evidence; NINA turns live speech into local Windows actions." />

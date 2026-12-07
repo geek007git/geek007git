@@ -4,6 +4,7 @@ The source is the public GitHub contribution calendar. Counts can include differ
 
 - **365-day total:** sum of all daily counts in the trailing 365-day window.
 - **Active days:** count of days where the daily total is greater than zero.
+- **Profile trend:** twelve adjacent 30-day totals (trailing 360 days), using straight lines between bucket endpoints. The summary metrics above it use the stated 365- and 7-day windows.
 - **30-day bars:** counts per calendar day, on a linear scale.
 - **7-day rate:** trailing mean of the current day and previous six days, not an estimate of future work.
 - **Heatmap:** fixed bins of 0, 1–2, 3–7, 8–15 and 16+ contributions. The current UTC day may be partial.
