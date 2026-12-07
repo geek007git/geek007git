@@ -60,6 +60,11 @@ A real-time voice assistant that can execute local Windows actions. <sub>Python 
 
 **AI coding:** [Claude Code](https://code.claude.com/docs/en/overview) · [Codex](https://openai.com/codex/). **Model routing:** [OmniRoute](https://github.com/cheaper-inference/OmniRoute), where I’ve also contributed fixes.
 
+**Exploring next**
+
+- **Coding agents:** [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/overview) for issue-to-PR workflows · [Cursor](https://cursor.com/product) for agent-assisted editing · [OpenCode](https://opencode.ai/docs/providers/) for comparing model providers.
+- **Research &amp; performance:** [OpenTelemetry](https://opentelemetry.io/docs/what-is-opentelemetry/) for request traces · [MLflow](https://mlflow.org/docs/latest/ml/tracking/) for experiment tracking.
+
 <details>
 <summary>Languages, frameworks, and scientific tools</summary>
 
