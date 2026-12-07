@@ -2,7 +2,7 @@
 
 Computer science undergraduate at Sathyabama Institute of Science and Technology, class of 2028. I build local-first software and AI systems that show their evidence. At ISRO SDSC SHAR, I worked on post-flight telemetry processing.
 
-[Projects](#selected-projects) · [Research](#research--engineering) · [Open source](#open-source) · [Activity](#contribution-record) · [LinkedIn](https://linkedin.com/in/shanmugapriyan2007)
+[Projects](#selected-projects) · [Research](#research--engineering) · [Open source](#open-source) · [Toolkit](#engineering-toolkit) · [Activity](#contribution-record) · [LinkedIn](https://linkedin.com/in/shanmugapriyan2007)
 
 ## Selected Projects
 
@@ -51,6 +51,29 @@ A real-time voice assistant that can execute local Windows actions. <sub>Python 
 
 **NVIDIA Megatron-LM:** [#9937](https://github.com/NVIDIA/Megatron-LM/pull/9937), [#9938](https://github.com/NVIDIA/Megatron-LM/pull/9938), [#9939](https://github.com/NVIDIA/Megatron-LM/pull/9939) (drafts) · **Kubernetes:** [#144583](https://github.com/kubernetes/kubernetes/pull/144583) (closed, not merged) · **Linux kernel:** [GNU Make jobserver patch](https://lists.openwall.net/linux-kernel/2026/11/07/445) (submitted)
 
+## Engineering Toolkit
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/dashboard/toolkit-compact.svg" />
+  <img src="assets/dashboard/toolkit.svg" width="880" alt="Toolkit: Claude Code and Codex for AI coding; OmniRoute for model routing; VS Code, Git, GitHub and Linux/WSL for development; pytest, Playwright and GitHub Actions for testing and CI; Docker, Kubernetes, Terraform and AWS for infrastructure; Hugging Face, Gemini, PyTorch and pgvector for model and data work." />
+</picture>
+
+**AI coding:** [Claude Code](https://code.claude.com/docs/en/overview) · [Codex](https://openai.com/codex/). **Model routing:** [OmniRoute](https://github.com/cheaper-inference/OmniRoute), where I’ve also contributed fixes.
+
+<details>
+<summary>Languages, frameworks, and scientific tools</summary>
+
+| Area | Stack |
+| :--- | :--- |
+| Languages | <img src="assets/atlas/languages.svg" width="172" alt="Python, Java, TypeScript, Rust, C, and Bash" /> · SQL |
+| Applied ML | PyTorch · TensorFlow · scikit-learn · Hugging Face · Gemini |
+| Apps &amp; APIs | React · Vite · Electron · Fastify · LiveKit Agents |
+| Data &amp; retrieval | PostgreSQL · pgvector · Redis · BullMQ · Supabase |
+| Scientific computing | MATLAB · NumPy · pandas · Matplotlib · Plotly |
+| Aerodynamics | OpenVSP/VSPAERO · OpenFOAM |
+
+</details>
+
 ## Contribution Record
 
 <img src="assets/dashboard/activity.svg" width="880" alt="GitHub activity dashboard: 365-day total and active days, 30-day activity bars, and a seven-day rolling average." />
@@ -58,18 +81,6 @@ A real-time voice assistant that can execute local Windows actions. <sub>Python 
 [Live GitHub calendar](https://github.com/geek007git#contributions) · [Daily data](assets/dashboard/activity.json) · [Method and refresh](docs/ACTIVITY-METHOD.md)
 
 <sub>Daily count c(t) is the number of contributions visible in GitHub’s public calendar. The rolling rate averages the last seven days; it is not a count of commits or a benchmark of engineering performance.</sub>
-
-<details>
-<summary>Engineering stack</summary>
-
-| Area | Tools |
-| :--- | :--- |
-| Languages | <img src="assets/atlas/languages.svg" width="172" alt="Python, Java, TypeScript, Rust, C, and Bash" /> · SQL |
-| AI &amp; data | <img src="assets/atlas/data.svg" width="144" alt="PyTorch, TensorFlow, scikit-learn, PostgreSQL, and Redis" /> · pgvector · Hugging Face |
-| Apps &amp; infrastructure | <img src="assets/atlas/systems.svg" width="172" alt="React, Electron, Docker, Kubernetes, Terraform, and Linux" /> |
-| Scientific computing | <img src="assets/atlas/science.svg" width="29" alt="MATLAB" /> · NumPy · pandas · Matplotlib · Plotly |
-
-</details>
 
 ---
 
