@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="205" height="135" viewBox="0 0 205 135" role="img" aria-labelledby="title">
+<title id="title">OmniRoute: merged pull requests</title>
+<rect x="1" y="1" width="203" height="133" rx="13" fill="#141920" stroke="#414b59"/>
+<path d="M15 2h175" stroke="#ff909c" stroke-width="2"/>
+<path d="M128 24h60M128 35h60M128 46h60M128 57h60M146 19v47m15-47v47m15-47v47" stroke="#2d3745" stroke-width="1"/>
+<rect x="13" y="16" width="50" height="50" rx="11" fill="#432533"/>
+<svg x="17" y="20" width="42" height="42" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="6" fill="url(#gradient)"/>
+  
+  <circle cx="16" cy="16" r="3" fill="white"/>
+  
+  <circle cx="8" cy="8" r="2" fill="white"/>
+  <circle cx="24" cy="8" r="2" fill="white"/>
+  <circle cx="8" cy="24" r="2" fill="white"/>
+  <circle cx="24" cy="24" r="2" fill="white"/>
+  <circle cx="16" cy="5" r="1.5" fill="white"/>
+  <circle cx="16" cy="27" r="1.5" fill="white"/>
+  
+  <line x1="16" y1="13" x2="8" y2="8" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="16" y1="13" x2="24" y2="8" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="16" y1="19" x2="8" y2="24" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="16" y1="19" x2="24" y2="24" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="16" y1="13" x2="16" y2="5" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="16" y1="19" x2="16" y2="27" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E54D5E"/>
+      <stop offset="1" stop-color="#C93D4E"/>
+    </linearGradient>
+  </defs>
+</svg>
+<text x="185" y="30" text-anchor="end" fill="#ff909c" font-family="monospace" font-size="11">03</text>
+<text x="14" y="95" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="25" font-weight="700">OmniRoute</text>
+<text x="15" y="117" fill="#ff909c" font-size="10" font-family="monospace" letter-spacing=".15">MERGED PULL REQUESTS</text>
+</svg>

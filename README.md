@@ -2,7 +2,21 @@
 
 I build software that shows its work: document tools that keep files on your machine, search systems that cite the page, and evaluation code that makes it possible to check the result. I’m a computer science undergraduate at Sathyabama, class of 2028. I previously worked on post-flight telemetry processing at ISRO SDSC SHAR.
 
-[Projects](#projects) · [Research](#research) · [Open source](#open-source) · [Résumé](#résumé) · [Activity](#github-activity) · [Email](mailto:shanthemach@gmail.com)
+[Open source](#open-source) · [Projects](#projects) · [Research](#research) · [Résumé](#résumé) · [Activity](#github-activity) · [Email](mailto:shanthemach@gmail.com)
+
+## Open Source
+
+<p>
+  <a href="https://github.com/NVIDIA/Megatron-LM/pull/9939"><img src="assets/portfolio/contributions/nvidia.svg" width="205" height="135" alt="NVIDIA Megatron-LM: draft pull requests" /></a>
+  <a href="https://github.com/kubernetes/kubernetes/pull/144583"><img src="assets/portfolio/contributions/kubernetes.svg" width="205" height="135" alt="Kubernetes: pull request closed without merge" /></a>
+  <a href="https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git"><img src="assets/portfolio/contributions/omniroute.svg" width="205" height="135" alt="OmniRoute: merged pull requests" /></a>
+  <a href="https://lists.openwall.net/linux-kernel/2026/11/07/445"><img src="assets/portfolio/contributions/linux.svg" width="205" height="135" alt="Linux kernel: patch submitted" /></a>
+</p>
+
+- **[OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · Provider state on bulk import [#12122](https://github.com/cheaper-inference/OmniRoute/pull/12122) and guardrail logging [#12117](https://github.com/cheaper-inference/OmniRoute/pull/12117).
+- **[Islet](https://github.com/goprocker/Islet/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · Fuzzy search ranking [#415](https://github.com/goprocker/Islet/pull/415) and Codex approvals [#154](https://github.com/goprocker/Islet/pull/154).
+
+**NVIDIA Megatron-LM:** [#9937](https://github.com/NVIDIA/Megatron-LM/pull/9937), [#9938](https://github.com/NVIDIA/Megatron-LM/pull/9938), [#9939](https://github.com/NVIDIA/Megatron-LM/pull/9939) (drafts) · **Kubernetes:** [#144583](https://github.com/kubernetes/kubernetes/pull/144583) (closed, not merged) · **Linux kernel:** [GNU Make jobserver patch](https://lists.openwall.net/linux-kernel/2026/11/07/445) (submitted)
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/dashboard/summary-compact.svg" />
@@ -54,24 +68,6 @@ I build software that shows its work: document tools that keep files on your mac
 | [Electricity forecast](https://github.com/geek007git/srm-ml#machine-learning-model) | 6,384 eligible hours, 958 held out chronologically. Test R²: persistence 0.8882, Ridge 0.9264, Random Forest 0.9613. Forest RMSE: 5.02 kWh. This is one building and one period. |
 
 </details>
-
-## Open Source
-
-<img src="assets/portfolio/merged-work.svg" width="880" alt="23 authored PRs merged across three repositories as of December 7, 2026: 12 Orion, 6 OmniRoute, 5 Islet." />
-
-- **[OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · Provider state on bulk import [#12122](https://github.com/cheaper-inference/OmniRoute/pull/12122) and guardrail logging [#12117](https://github.com/cheaper-inference/OmniRoute/pull/12117).
-- **[Islet](https://github.com/goprocker/Islet/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · Fuzzy search ranking [#415](https://github.com/goprocker/Islet/pull/415) and Codex approvals [#154](https://github.com/goprocker/Islet/pull/154).
-- **[Orion](https://github.com/msclubsist/Orion-Hackathon/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · Campus hackathon infrastructure, including the admin roster export fix [#8](https://github.com/msclubsist/Orion-Hackathon/pull/8).
-
-**Upstream submissions**
-
-<p>
-  <a href="https://github.com/NVIDIA/Megatron-LM/pull/9939"><img src="assets/atlas/nvidia.svg" alt="NVIDIA Megatron-LM draft PR" /></a>
-  <a href="https://github.com/kubernetes/kubernetes/pull/144583"><img src="assets/atlas/kubernetes.svg" alt="Kubernetes PR, closed without merge" /></a>
-  <a href="https://lists.openwall.net/linux-kernel/2026/11/07/445"><img src="assets/atlas/linux.svg" alt="Submitted Linux kernel patch" /></a>
-</p>
-
-**NVIDIA Megatron-LM:** [#9937](https://github.com/NVIDIA/Megatron-LM/pull/9937), [#9938](https://github.com/NVIDIA/Megatron-LM/pull/9938), [#9939](https://github.com/NVIDIA/Megatron-LM/pull/9939) (drafts) · **Kubernetes:** [#144583](https://github.com/kubernetes/kubernetes/pull/144583) (closed, not merged) · **Linux kernel:** [GNU Make jobserver patch](https://lists.openwall.net/linux-kernel/2026/11/07/445) (submitted)
 
 > “I’m going to become the King of the Pirates!”  
 > [Monkey D. Luffy, *One Piece*](https://one-piece.com/news/o20220411_13783/index.html). Meanwhile, I’m still looking for the One Piece in `node_modules`.
