@@ -2,12 +2,17 @@
 
 <img src="assets/portfolio/field-notes.svg" width="820" alt="Engineering field notes: Shanmugapriyan S, open source, applied AI, engineering research." />
 
-I build software that shows its work: document tools that keep files on your machine, search systems that cite the page, and evaluation code that makes it possible to check the result. I’m a computer science undergraduate, class of 2028.
+I’m a computer science undergraduate (2028) building local-first document tools, search systems that cite their sources, and reproducible model evaluations. At ISRO SDSC SHAR, I worked on automating post-flight telemetry processing.
+
+[Space & Aerospace](#space--aerospace) · [Open source](#open-source) · [Projects](#projects) · [Research](#research) · [Résumé](#résumé) · [Activity](#github-activity) · [Email](mailto:shanthemach@gmail.com)
+
+<details>
+<summary>A line I come back to · One Piece</summary>
 
 > **“I don’t want to go on a boring adventure like that!”**  
 > Monkey D. Luffy · [One Piece, episode 400](https://www.crunchyroll.com/watch/G65VJD3G6/roger-and-rayleigh--the-king-of-the-pirates-and-his-right-hand-man)
 
-[Space & Aerospace](#space--aerospace) · [Open source](#open-source) · [Projects](#projects) · [Research](#research) · [Résumé](#résumé) · [Activity](#github-activity) · [Email](mailto:shanthemach@gmail.com)
+</details>
 
 ## Space & Aerospace
 
@@ -21,8 +26,6 @@ I build software that shows its work: document tools that keep files on your mac
 
 **[NASA International Space Apps Challenge](https://www.spaceappschallenge.org/)** · Open-data hackathon for building projects around real problems on Earth and in space.
 
-*Lab note: Launch day gets the headlines. The data gets the last word.*
-
 ## Open Source
 
 <p>
@@ -33,11 +36,6 @@ I build software that shows its work: document tools that keep files on your mac
   <a href="https://lists.openwall.net/linux-kernel/2026/11/07/445"><img src="assets/portfolio/contributions/linux.svg" width="396" alt="Linux kernel: patch submitted" /></a>
 </p>
 
-> **“Build something worthy of your education, your potential and the people who believed in you long before the world did.”**  
-> Jensen Huang · [Carnegie Mellon commencement, 2026](https://blogs.nvidia.com/blog/nvidia-ceo-carnegie-mellon-commencement-address/)
-
-*Lab note: The demo is a minute long. The work is making it run twice.*
-
 ### Merged contributions
 
 - **[OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · Provider state on bulk import [#12122](https://github.com/cheaper-inference/OmniRoute/pull/12122) and guardrail logging [#12117](https://github.com/cheaper-inference/OmniRoute/pull/12117).
@@ -45,14 +43,17 @@ I build software that shows its work: document tools that keep files on your mac
 
 ### Other upstream submissions
 
-**NVIDIA Megatron-LM:** [#9937](https://github.com/NVIDIA/Megatron-LM/pull/9937), [#9938](https://github.com/NVIDIA/Megatron-LM/pull/9938), [#9939](https://github.com/NVIDIA/Megatron-LM/pull/9939) (drafts) · **Kubernetes:** [#144583](https://github.com/kubernetes/kubernetes/pull/144583) (closed, not merged) · **Linux kernel:** [GNU Make jobserver patch](https://lists.openwall.net/linux-kernel/2026/11/07/445) (submitted)
+- **NVIDIA Megatron-LM:** Draft PRs [#9937](https://github.com/NVIDIA/Megatron-LM/pull/9937), [#9938](https://github.com/NVIDIA/Megatron-LM/pull/9938), [#9939](https://github.com/NVIDIA/Megatron-LM/pull/9939).
+- **Kubernetes:** [#144583](https://github.com/kubernetes/kubernetes/pull/144583), closed without a merge.
+- **Linux kernel:** Submitted the [GNU Make jobserver patch](https://lists.openwall.net/linux-kernel/2026/11/07/445).
+
+> “How would I redo this? How would I reinvent this whole thing?”  
+> Jensen Huang · [Stanford GSB interview on first-principles thinking](https://www.gsb.stanford.edu/insights/jensen-huang-how-use-first-principles-thinking-drive-decisions)
 
 ## Projects
 
-> **“And the only way to do great work is to love what you do.”**  
+> “And the only way to do great work is to love what you do.”  
 > Steve Jobs · [Stanford commencement, 2005](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)
-
-*Lab note: A feature isn’t finished until someone can use it without you in the room.*
 
 ### Project index
 
@@ -78,15 +79,18 @@ I build software that shows its work: document tools that keep files on your mac
 
 </details>
 
+<details>
+<summary>Project epigraph · Batman Begins</summary>
+
 > **“It’s not who I am underneath… but what I do that defines me.”**  
 > Bruce Wayne / Batman · [Batman Begins, 2005](https://thesuccessfulscreenwriter.com/wp-content/uploads/BATMAN-BEGINS-SCRIPT.pdf#page=137)
 
+</details>
+
 ## Research
 
-> **“The progressive development of man is vitally dependent on invention.”**  
+> “The progressive development of man is vitally dependent on invention.”  
 > Nikola Tesla · [My Inventions, 1919](https://en.wikisource.org/wiki/My_Inventions#I._My_Early_Life.)
-
-*Lab note: The experiment starts where the sketch stops making sense.*
 
 ### Papers and benchmarks
 
@@ -161,6 +165,16 @@ I use [Codex](https://openai.com/codex/) and [Claude Code](https://code.claude.c
 
 > **“He’s a silent guardian, a watchful protector… a dark knight.”**  
 > Jim Gordon · [The Dark Knight, 2008](https://www.nolanfans.com/library/pdf/thedarkknight-screenplay.pdf#page=141)
+
+<details>
+<summary>Original lab notes</summary>
+
+- Launch day gets the headlines. The data gets the last word.
+- The demo is a minute long. The work is making it run twice.
+- A feature isn’t finished until someone can use it without you in the room.
+- The experiment starts where the sketch stops making sense.
+
+</details>
 
 ---
 
