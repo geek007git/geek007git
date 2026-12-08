@@ -4,6 +4,9 @@ Computer science undergraduate (2028). I build offline document tools, search th
 
 [Experience](#experience) · [Projects](#projects) · [Open source](#open-source) · [Research](#research) · [Résumé](RESUME.md) · [Email](mailto:shanthemach@gmail.com)
 
+> “I don’t want to go on a boring adventure like that!”  
+> Monkey D. Luffy · One Piece, episode 400
+
 ## Experience
 
 **[ISRO · SDSC SHAR](https://www.isro.gov.in/ISRO_EN/SDSC.html)** · Engineering intern, Sep–Oct 2026  
@@ -29,6 +32,9 @@ Co-developed a Python pipeline to automate post-flight telemetry processing, sup
 
 </details>
 
+> “And the only way to do great work is to love what you do.”  
+> Steve Jobs · Stanford commencement, 2005
+
 ## Open Source
 
 <p>
@@ -43,6 +49,9 @@ Co-developed a Python pipeline to automate post-flight telemetry processing, sup
 - **NVIDIA Megatron-LM:** Draft PRs [#9937](https://github.com/NVIDIA/Megatron-LM/pull/9937), [#9938](https://github.com/NVIDIA/Megatron-LM/pull/9938), and [#9939](https://github.com/NVIDIA/Megatron-LM/pull/9939).
 - **Kubernetes:** [#144583](https://github.com/kubernetes/kubernetes/pull/144583), closed without merge.
 - **Linux kernel:** Submitted a [GNU Make jobserver patch](https://lists.openwall.net/linux-kernel/2026/11/07/445).
+
+> “If we were built like every other company, we would achieve the same thing as every other company.”  
+> Jensen Huang · U.S. Senate Banking Committee hearing, December 2026
 
 ## Research
 
@@ -61,6 +70,9 @@ Co-developed a Python pipeline to automate post-flight telemetry processing, sup
 | [Electricity forecast](https://github.com/geek007git/srm-ml#machine-learning-model) | 6,384 eligible hours, 958 held out chronologically. Test R²: persistence 0.8882, Ridge 0.9264, Random Forest 0.9613. Forest RMSE: 5.02 kWh. This is one building and one period. |
 
 </details>
+
+> “The progressive development of man is vitally dependent on invention.”  
+> Nikola Tesla · My Inventions, 1919
 
 ## Tools
 
@@ -93,28 +105,13 @@ I use [Codex](https://openai.com/codex/) and [Claude Code](https://code.claude.c
 
 </details>
 
-<details>
-<summary>Inspirations · Jensen, Jobs, Tesla, One Piece & Batman</summary>
-
-> “If we were built like every other company, we would achieve the same thing as every other company.”  
-> Jensen Huang · U.S. Senate Banking Committee hearing, December 2026
-
-> “And the only way to do great work is to love what you do.”  
-> Steve Jobs · Stanford commencement, 2005
-
-> “The progressive development of man is vitally dependent on invention.”  
-> Nikola Tesla · My Inventions, 1919
-
-> “I don’t want to go on a boring adventure like that!”  
-> Monkey D. Luffy · One Piece, episode 400
+## After Hours
 
 > “It’s not who I am underneath… but what I do that defines me.”  
 > Bruce Wayne / Batman · Batman Begins, 2005
 
 > “He’s a silent guardian, a watchful protector… a dark knight.”  
 > Jim Gordon · The Dark Knight, 2008
-
-</details>
 
 ---
 
