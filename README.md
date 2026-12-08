@@ -2,7 +2,7 @@
 
 <img src="assets/portfolio/field-notes.svg" width="820" alt="Engineering field notes: Shanmugapriyan S, open source, applied AI, engineering research." />
 
-I build software that shows its work: document tools that keep files on your machine, search systems that cite the page, and evaluation code that makes it possible to check the result. I’m a computer science undergraduate at Sathyabama, class of 2028. I previously worked on post-flight telemetry processing at ISRO SDSC SHAR.
+I build software that shows its work: document tools that keep files on your machine, search systems that cite the page, and evaluation code that makes it possible to check the result. I’m a computer science undergraduate, class of 2028. I previously worked on post-flight telemetry processing at ISRO SDSC SHAR.
 
 [Open source](#open-source) · [Projects](#projects) · [Research](#research) · [Résumé](#résumé) · [Activity](#github-activity) · [Email](mailto:shanthemach@gmail.com)
 
@@ -91,7 +91,7 @@ I build software that shows its work: document tools that keep files on your mac
 **ISRO SDSC SHAR · Intern, September–October 2026**  
 Co-developed a Python pipeline with one teammate to automate post-flight telemetry processing and authored the internship report.
 
-**Sathyabama Institute of Science and Technology · B.E. Computer Science & Engineering, expected 2028**  
+**B.E. Computer Science & Engineering · Expected 2028**  
 Technical Lead, AWS Student Builder Group. Smart India Hackathon 2025 finalist, Threx finalist, Google GenAI 2025 regional participant, and India Book of Records event participant.
 
 **Open-source labs I authored**
