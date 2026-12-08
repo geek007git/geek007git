@@ -1,4 +1,4 @@
-# Shanmugapriyan S
+<h1><img src="assets/portfolio/minimal/name-serif.svg" width="494" alt="Shanmugapriyan S" /></h1>
 
 Computer science undergraduate, class of 2028. I work on offline document tools, multimodal search, and model evaluation.
 
