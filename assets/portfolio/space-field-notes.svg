@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="202" viewBox="0 0 820 202" role="img" aria-labelledby="t d">
+<title id="t">ISRO SDSC SHAR internship</title>
+<desc id="d">Post-flight telemetry, Python tooling, and engineering analysis. The orbit graphic is illustrative.</desc>
+<defs>
+  <linearGradient id="bg"><stop stop-color="#101826"/><stop offset="1" stop-color="#1e2840"/></linearGradient>
+  <linearGradient id="ring"><stop stop-color="#8ebaff"/><stop offset="1" stop-color="#f3cb7a"/></linearGradient>
+  <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#8298c1" opacity=".23"/></pattern>
+</defs>
+<rect x="1" y="1" width="818" height="200" rx="15" fill="url(#bg)" stroke="#5a6887"/>
+<rect x="536" y="14" width="269" height="174" rx="11" fill="url(#g)"/>
+<circle cx="678" cy="100" r="49" fill="#18253c" stroke="#83a7db" stroke-opacity=".5"/>
+<path d="M630 100h96m-48-49v98m-42-28c23-10 60-10 84 0m-84-42c23 10 60 10 84 0" fill="none" stroke="#83a7db" stroke-opacity=".32"/>
+<ellipse cx="679" cy="100" rx="113" ry="35" transform="rotate(-24 679 100)" fill="none" stroke="url(#ring)" stroke-width="2"/>
+<circle cx="753" cy="48" r="6" fill="#f3cb7a"/>
+<path d="M33 26h55" stroke="#f3cb7a" stroke-width="4"/>
+<text x="33" y="54" fill="#f3cb7a" font-family="monospace" font-size="16" font-weight="700" letter-spacing="1.7">AEROSPACE EXPERIENCE</text>
+<text x="29" y="114" fill="#f8f9fc" font-family="Arial,sans-serif" font-size="54" font-weight="800">ISRO SDSC SHAR</text>
+<text x="33" y="149" fill="#c6d9f8" font-family="Arial,sans-serif" font-size="22">Post-flight telemetry &amp; analysis</text>
+<text x="33" y="177" fill="#f3cb7a" font-family="monospace" font-size="13" letter-spacing="1">SRIHARIKOTA / SEP–OCT 2026</text>
+</svg>

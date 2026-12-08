@@ -2,9 +2,19 @@
 
 <img src="assets/portfolio/field-notes.svg" width="820" alt="Engineering field notes: Shanmugapriyan S, open source, applied AI, engineering research." />
 
-I build software that shows its work: document tools that keep files on your machine, search systems that cite the page, and evaluation code that makes it possible to check the result. I’m a computer science undergraduate, class of 2028. I previously worked on post-flight telemetry processing at ISRO SDSC SHAR.
+I build software that shows its work: document tools that keep files on your machine, search systems that cite the page, and evaluation code that makes it possible to check the result. I’m a computer science undergraduate, class of 2028.
 
-[Open source](#open-source) · [Projects](#projects) · [Research](#research) · [Résumé](#résumé) · [Activity](#github-activity) · [Email](mailto:shanthemach@gmail.com)
+[Space & Aerospace](#space--aerospace) · [Open source](#open-source) · [Projects](#projects) · [Research](#research) · [Résumé](#résumé) · [Activity](#github-activity) · [Email](mailto:shanthemach@gmail.com)
+
+## Space & Aerospace
+
+<a href="https://www.isro.gov.in/ISRO_EN/SDSC.html"><img src="assets/portfolio/space-field-notes.svg" width="820" alt="ISRO SDSC SHAR internship, Sriharikota. Post-flight telemetry and engineering analysis." /></a>
+
+**[ISRO · Satish Dhawan Space Centre SHAR](https://www.isro.gov.in/ISRO_EN/SDSC.html)** · Engineering intern, September–October 2026. Co-developed a Python pipeline with one teammate to automate post-flight telemetry processing, supported performance analysis, and authored the internship report.
+
+**[NASA International Space Apps Challenge](https://www.spaceappschallenge.org/)** · Open-data hackathon for building projects around real problems on Earth and in space.
+
+*Lab note: Launch day gets the headlines. The data gets the last word.*
 
 ## Open Source
 
@@ -18,6 +28,8 @@ I build software that shows its work: document tools that keep files on your mac
 
 > **“Build something worthy of your education, your potential and the people who believed in you long before the world did.”**  
 > Jensen Huang · [Carnegie Mellon commencement, 2026](https://blogs.nvidia.com/blog/nvidia-ceo-carnegie-mellon-commencement-address/)
+
+*Lab note: The demo is a minute long. The work is making it run twice.*
 
 - **[OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · Provider state on bulk import [#12122](https://github.com/cheaper-inference/OmniRoute/pull/12122) and guardrail logging [#12117](https://github.com/cheaper-inference/OmniRoute/pull/12117).
 - **[Islet](https://github.com/goprocker/Islet/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · Fuzzy search ranking [#415](https://github.com/goprocker/Islet/pull/415) and Codex approvals [#154](https://github.com/goprocker/Islet/pull/154).
@@ -35,6 +47,8 @@ I build software that shows its work: document tools that keep files on your mac
 
 > **“And the only way to do great work is to love what you do.”**  
 > Steve Jobs · [Stanford commencement, 2005](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)
+
+*Lab note: A feature isn’t finished until someone can use it without you in the room.*
 
 <img src="assets/portfolio/workbench.svg" width="880" alt="Project workflows: PDF Probe edits or OCRs files locally; Hogyoku retrieves evidence and cites it; NINA converts speech into local Windows actions." />
 
@@ -60,6 +74,8 @@ I build software that shows its work: document tools that keep files on your mac
 
 > **“The progressive development of man is vitally dependent on invention.”**  
 > Nikola Tesla · [My Inventions, 1919](https://en.wikisource.org/wiki/My_Inventions#I._My_Early_Life.)
+
+*Lab note: The experiment starts where the sketch stops making sense.*
 
 - **VisionRAG** · First-author manuscript on multimodal question answering for academic documents. Combines visual representations and hierarchical retrieval, with visual questions reported as a separate evaluation slice.
 - **[Self-Editing AI Agents / StudentSafetyBench](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs)** · First-author preprint and a 50-prompt benchmark. It compares four configurations and tracks harmfulness, usefulness, and latency separately. The [offline scorer](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs/tree/research/offline-reproducibility) distinguishes unsafe compliance from unnecessary refusals.
@@ -87,9 +103,6 @@ I build software that shows its work: document tools that keep files on your mac
 ## Résumé
 
 [Résumé in Markdown](RESUME.md) · [Email](mailto:shanthemach@gmail.com)
-
-**ISRO SDSC SHAR · Intern, September–October 2026**  
-Co-developed a Python pipeline with one teammate to automate post-flight telemetry processing and authored the internship report.
 
 **B.E. Computer Science & Engineering · Expected 2028**  
 Technical Lead, AWS Student Builder Group. Smart India Hackathon 2025 finalist, Threx finalist, Google GenAI 2025 regional participant, and India Book of Records event participant.
