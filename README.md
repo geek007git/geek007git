@@ -1,5 +1,7 @@
 # Shanmugapriyan S
 
+<img src="assets/portfolio/field-notes.svg" width="820" alt="Engineering field notes: Shanmugapriyan S, open source, applied AI, engineering research." />
+
 I build software that shows its work: document tools that keep files on your machine, search systems that cite the page, and evaluation code that makes it possible to check the result. I’m a computer science undergraduate at Sathyabama, class of 2028. I previously worked on post-flight telemetry processing at ISRO SDSC SHAR.
 
 [Open source](#open-source) · [Projects](#projects) · [Research](#research) · [Résumé](#résumé) · [Activity](#github-activity) · [Email](mailto:shanthemach@gmail.com)
@@ -7,11 +9,15 @@ I build software that shows its work: document tools that keep files on your mac
 ## Open Source
 
 <p>
-  <a href="https://github.com/NVIDIA/Megatron-LM/pull/9939"><img src="assets/portfolio/contributions/nvidia.svg" width="205" height="135" alt="NVIDIA Megatron-LM: draft pull requests" /></a>
-  <a href="https://github.com/kubernetes/kubernetes/pull/144583"><img src="assets/portfolio/contributions/kubernetes.svg" width="205" height="135" alt="Kubernetes: pull request closed without merge" /></a>
-  <a href="https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git"><img src="assets/portfolio/contributions/omniroute.svg" width="205" height="135" alt="OmniRoute: merged pull requests" /></a>
-  <a href="https://lists.openwall.net/linux-kernel/2026/11/07/445"><img src="assets/portfolio/contributions/linux.svg" width="205" height="135" alt="Linux kernel: patch submitted" /></a>
+  <a href="https://github.com/NVIDIA/Megatron-LM/pull/9939"><img src="assets/portfolio/contributions/nvidia.svg" width="396" alt="NVIDIA Megatron-LM: draft pull requests" /></a>
+  <a href="https://github.com/kubernetes/kubernetes/pull/144583"><img src="assets/portfolio/contributions/kubernetes.svg" width="396" alt="Kubernetes: pull request closed without merge" /></a>
+  <br />
+  <a href="https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git"><img src="assets/portfolio/contributions/omniroute.svg" width="396" alt="OmniRoute: merged pull requests" /></a>
+  <a href="https://lists.openwall.net/linux-kernel/2026/11/07/445"><img src="assets/portfolio/contributions/linux.svg" width="396" alt="Linux kernel: patch submitted" /></a>
 </p>
+
+> **“Build something worthy of your education, your potential and the people who believed in you long before the world did.”**  
+> Jensen Huang · [Carnegie Mellon commencement, 2026](https://blogs.nvidia.com/blog/nvidia-ceo-carnegie-mellon-commencement-address/)
 
 - **[OmniRoute](https://github.com/cheaper-inference/OmniRoute/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · Provider state on bulk import [#12122](https://github.com/cheaper-inference/OmniRoute/pull/12122) and guardrail logging [#12117](https://github.com/cheaper-inference/OmniRoute/pull/12117).
 - **[Islet](https://github.com/goprocker/Islet/pulls?q=is%3Apr+is%3Amerged+author%3Ageek007git)** · Fuzzy search ranking [#415](https://github.com/goprocker/Islet/pull/415) and Codex approvals [#154](https://github.com/goprocker/Islet/pull/154).
@@ -26,6 +32,9 @@ I build software that shows its work: document tools that keep files on your mac
 > “Every project starts with ‘this should take an hour.’ That’s usually the first bug.”
 
 ## Projects
+
+> **“And the only way to do great work is to love what you do.”**  
+> Steve Jobs · [Stanford commencement, 2005](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)
 
 <img src="assets/portfolio/workbench.svg" width="880" alt="Project workflows: PDF Probe edits or OCRs files locally; Hogyoku retrieves evidence and cites it; NINA converts speech into local Windows actions." />
 
@@ -48,6 +57,9 @@ I build software that shows its work: document tools that keep files on your mac
 </details>
 
 ## Research
+
+> **“The progressive development of man is vitally dependent on invention.”**  
+> Nikola Tesla · [My Inventions, 1919](https://en.wikisource.org/wiki/My_Inventions#I._My_Early_Life.)
 
 - **VisionRAG** · First-author manuscript on multimodal question answering for academic documents. Combines visual representations and hierarchical retrieval, with visual questions reported as a separate evaluation slice.
 - **[Self-Editing AI Agents / StudentSafetyBench](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs)** · First-author preprint and a 50-prompt benchmark. It compares four configurations and tracks harmfulness, usefulness, and latency separately. The [offline scorer](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs/tree/research/offline-reproducibility) distinguishes unsafe compliance from unnecessary refusals.

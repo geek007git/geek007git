@@ -1,11 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="205" height="135" viewBox="0 0 205 135" role="img" aria-labelledby="title">
-<title id="title">NVIDIA Megatron-LM: draft pull requests</title>
-<rect x="1" y="1" width="203" height="133" rx="13" fill="#141920" stroke="#414b59"/>
-<path d="M15 2h175" stroke="#9de040" stroke-width="2"/>
-<path d="M128 24h60M128 35h60M128 46h60M128 57h60M146 19v47m15-47v47m15-47v47" stroke="#2d3745" stroke-width="1"/>
-<rect x="13" y="16" width="50" height="50" rx="11" fill="#233319"/>
-<path d="M8.948 8.798v-1.43a6.7 6.7 0 0 1 .424-.018c3.922-.124 6.493 3.374 6.493 3.374s-2.774 3.851-5.75 3.851c-.398 0-.787-.062-1.158-.185v-4.346c1.528.185 1.837.857 2.747 2.385l2.04-1.714s-1.492-1.952-4-1.952a6.016 6.016 0 0 0-.796.035m0-4.735v2.138l.424-.027c5.45-.185 9.01 4.47 9.01 4.47s-4.08 4.964-8.33 4.964c-.37 0-.733-.035-1.095-.097v1.325c.3.035.61.062.91.062 3.957 0 6.82-2.023 9.593-4.408.459.371 2.34 1.263 2.73 1.652-2.633 2.208-8.772 3.984-12.253 3.984-.335 0-.653-.018-.971-.053v1.864H24V4.063zm0 10.326v1.131c-3.657-.654-4.673-4.46-4.673-4.46s1.758-1.944 4.673-2.262v1.237H8.94c-1.528-.186-2.73 1.245-2.73 1.245s.68 2.412 2.739 3.11M2.456 10.9s2.164-3.197 6.5-3.533V6.201C4.153 6.59 0 10.653 0 10.653s2.35 6.802 8.948 7.42v-1.237c-4.84-.6-6.492-5.936-6.492-5.936z" fill="#9de040" transform="translate(19 23) scale(1.55)"/>
-<text x="185" y="30" text-anchor="end" fill="#9de040" font-family="monospace" font-size="11">01</text>
-<text x="14" y="95" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="25" font-weight="700">NVIDIA</text>
-<text x="15" y="117" fill="#9de040" font-size="10" font-family="monospace" letter-spacing=".15">MEGATRON-LM · DRAFT PRs</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="146" viewBox="0 0 396 146" role="img" aria-labelledby="title">
+<title id="title">NVIDIA · DRAFT PULL REQUESTS</title>
+<defs><linearGradient id="field" x2="1" y2="1"><stop stop-color="#a9f25a" stop-opacity=".23"/><stop offset="1" stop-color="#a9f25a" stop-opacity="0"/></linearGradient><pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0v14" fill="none" stroke="#a9f25a" stroke-opacity=".14"/></pattern></defs>
+<rect x="1" y="1" width="394" height="144" rx="14" fill="#11151d" stroke="#a9f25a" stroke-opacity=".65"/>
+<rect x="2" y="2" width="392" height="142" rx="13" fill="url(#field)"/>
+<rect x="288" y="12" width="94" height="122" rx="8" fill="url(#grid)"/>
+<path d="M16 2h96M16 144h50" stroke="#a9f25a" stroke-width="3"/>
+<rect x="17" y="28" width="87" height="87" rx="17" fill="#11151d" stroke="#a9f25a" stroke-opacity=".7"/>
+<g transform="translate(-9 -7) scale(1.82)"><path d="M8.948 8.798v-1.43a6.7 6.7 0 0 1 .424-.018c3.922-.124 6.493 3.374 6.493 3.374s-2.774 3.851-5.75 3.851c-.398 0-.787-.062-1.158-.185v-4.346c1.528.185 1.837.857 2.747 2.385l2.04-1.714s-1.492-1.952-4-1.952a6.016 6.016 0 0 0-.796.035m0-4.735v2.138l.424-.027c5.45-.185 9.01 4.47 9.01 4.47s-4.08 4.964-8.33 4.964c-.37 0-.733-.035-1.095-.097v1.325c.3.035.61.062.91.062 3.957 0 6.82-2.023 9.593-4.408.459.371 2.34 1.263 2.73 1.652-2.633 2.208-8.772 3.984-12.253 3.984-.335 0-.653-.018-.971-.053v1.864H24V4.063zm0 10.326v1.131c-3.657-.654-4.673-4.46-4.673-4.46s1.758-1.944 4.673-2.262v1.237H8.94c-1.528-.186-2.73 1.245-2.73 1.245s.68 2.412 2.739 3.11M2.456 10.9s2.164-3.197 6.5-3.533V6.201C4.153 6.59 0 10.653 0 10.653s2.35 6.802 8.948 7.42v-1.237c-4.84-.6-6.492-5.936-6.492-5.936z" fill="#9de040" transform="translate(19 23) scale(1.55)"/></g>
+<text x="122" y="40" fill="#a9f25a" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1">MEGATRON-LM</text>
+<text x="122" y="82" fill="#f6f8fc" font-family="Arial,sans-serif" font-size="39" font-weight="800">NVIDIA</text>
+<rect x="123" y="96" width="194" height="25" rx="5" fill="#10141c" stroke="#a9f25a" stroke-opacity=".55"/>
+<text x="132" y="113" fill="#a9f25a" font-family="monospace" font-size="12" font-weight="700">DRAFT PULL REQUESTS</text>
+<text x="368" y="33" text-anchor="end" fill="#a9f25a" font-family="monospace" font-size="11">01</text>
 </svg>

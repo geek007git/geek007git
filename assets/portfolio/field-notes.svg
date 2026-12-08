@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="212" viewBox="0 0 820 212" role="img" aria-labelledby="title desc">
+<title id="title">Shanmugapriyan S</title><desc id="desc">Open source, applied AI, and engineering research. Computer science, class of 2028.</desc>
+<defs>
+  <pattern id="g" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" fill="none" stroke="#647290" opacity=".23"/></pattern>
+  <linearGradient id="b"><stop stop-color="#10131b"/><stop offset="1" stop-color="#232334"/></linearGradient>
+  <linearGradient id="s"><stop stop-color="#f3cb7a"/><stop offset="1" stop-color="#f18491"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="818" height="210" rx="15" fill="url(#b)" stroke="#62697e"/>
+<rect x="505" y="12" width="298" height="188" rx="10" fill="url(#g)"/>
+<path d="M510 170Q558 160 601 88T793 35M510 187Q577 170 621 102T793 55M535 194Q596 176 644 117T793 74" fill="none" stroke="#f18e95" opacity=".26"/>
+<path d="M524 184l64-25 37-47 51 12 44-61 65-25" fill="none" stroke="#f3cb7a" stroke-width="2" opacity=".52"/>
+<circle cx="720" cy="63" r="4" fill="#f3cb7a"/><circle cx="785" cy="38" r="4" fill="#f18491"/>
+<path d="M28 29h50" stroke="url(#s)" stroke-width="4"/>
+<text x="29" y="58" fill="#f3cb7a" font-size="16" font-weight="700" letter-spacing="2" font-family="monospace">ENGINEERING FIELD NOTES</text>
+<text x="26" y="119" fill="#fbf9f5" stroke="#11151d" stroke-width="7" paint-order="stroke" font-size="50" font-weight="800" font-family="Arial,sans-serif">SHANMUGAPRIYAN S</text>
+<text x="30" y="156" fill="#dce4f6" font-size="19" font-family="Arial,sans-serif">Open source · Applied AI · Engineering research</text>
+<text x="30" y="185" fill="#f1abac" font-size="13" letter-spacing="1.4" font-family="monospace">COMPUTER SCIENCE / CLASS OF 2028</text>
+</svg>

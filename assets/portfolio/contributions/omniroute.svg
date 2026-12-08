@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="205" height="135" viewBox="0 0 205 135" role="img" aria-labelledby="title">
-<title id="title">OmniRoute: merged pull requests</title>
-<rect x="1" y="1" width="203" height="133" rx="13" fill="#141920" stroke="#414b59"/>
-<path d="M15 2h175" stroke="#ff909c" stroke-width="2"/>
-<path d="M128 24h60M128 35h60M128 46h60M128 57h60M146 19v47m15-47v47m15-47v47" stroke="#2d3745" stroke-width="1"/>
-<rect x="13" y="16" width="50" height="50" rx="11" fill="#432533"/>
-<svg x="17" y="20" width="42" height="42" viewBox="0 0 32 32" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="146" viewBox="0 0 396 146" role="img" aria-labelledby="title">
+<title id="title">OmniRoute · MERGED PULL REQUESTS</title>
+<defs><linearGradient id="field" x2="1" y2="1"><stop stop-color="#ff8e9c" stop-opacity=".23"/><stop offset="1" stop-color="#ff8e9c" stop-opacity="0"/></linearGradient><pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0v14" fill="none" stroke="#ff8e9c" stroke-opacity=".14"/></pattern></defs>
+<rect x="1" y="1" width="394" height="144" rx="14" fill="#11151d" stroke="#ff8e9c" stroke-opacity=".65"/>
+<rect x="2" y="2" width="392" height="142" rx="13" fill="url(#field)"/>
+<rect x="288" y="12" width="94" height="122" rx="8" fill="url(#grid)"/>
+<path d="M16 2h96M16 144h50" stroke="#ff8e9c" stroke-width="3"/>
+<rect x="17" y="28" width="87" height="87" rx="17" fill="#11151d" stroke="#ff8e9c" stroke-opacity=".7"/>
+<g transform="translate(-9 -7) scale(1.82)"><svg x="17" y="20" width="42" height="42" viewBox="0 0 32 32" fill="none">
   <rect width="32" height="32" rx="6" fill="url(#gradient)"/>
   
   <circle cx="16" cy="16" r="3" fill="white"/>
@@ -28,8 +30,10 @@
       <stop offset="1" stop-color="#C93D4E"/>
     </linearGradient>
   </defs>
-</svg>
-<text x="185" y="30" text-anchor="end" fill="#ff909c" font-family="monospace" font-size="11">03</text>
-<text x="14" y="95" fill="#f5f6fa" font-family="Arial, sans-serif" font-size="25" font-weight="700">OmniRoute</text>
-<text x="15" y="117" fill="#ff909c" font-size="10" font-family="monospace" letter-spacing=".15">MERGED PULL REQUESTS</text>
+</svg></g>
+<text x="122" y="40" fill="#ff8e9c" font-family="monospace" font-size="12" font-weight="700" letter-spacing="1">LLM GATEWAY</text>
+<text x="122" y="82" fill="#f6f8fc" font-family="Arial,sans-serif" font-size="39" font-weight="800">OmniRoute</text>
+<rect x="123" y="96" width="194" height="25" rx="5" fill="#10141c" stroke="#ff8e9c" stroke-opacity=".55"/>
+<text x="132" y="113" fill="#ff8e9c" font-family="monospace" font-size="12" font-weight="700">MERGED PULL REQUESTS</text>
+<text x="368" y="33" text-anchor="end" fill="#ff8e9c" font-family="monospace" font-size="11">03</text>
 </svg>
