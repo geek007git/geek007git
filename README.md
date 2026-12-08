@@ -47,8 +47,8 @@ I’m a computer science undergraduate (2028) building local-first document tool
 - **Kubernetes:** [#144583](https://github.com/kubernetes/kubernetes/pull/144583), closed without a merge.
 - **Linux kernel:** Submitted the [GNU Make jobserver patch](https://lists.openwall.net/linux-kernel/2026/11/07/445).
 
-> “How would I redo this? How would I reinvent this whole thing?”  
-> Jensen Huang · [Stanford GSB interview on first-principles thinking](https://www.gsb.stanford.edu/insights/jensen-huang-how-use-first-principles-thinking-drive-decisions)
+> “If we were built like every other company, we would achieve the same thing as every other company.”  
+> Jensen Huang · [U.S. Senate Banking Committee hearing, December 2026](https://www.pcgamer.com/hardware/live/news/live-jensen-huangs-public-committee-hearing-is-today/#:~:text=If%20we%20were%20built%20like%20every%20other%20company)
 
 ## Projects
 
