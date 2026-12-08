@@ -1,6 +1,6 @@
 # Shanmugapriyan S
 
-Computer science undergraduate (2028). I build offline document tools, search that cites its sources, and reproducible evaluations.
+Computer science undergraduate, class of 2028. I work on offline document tools, multimodal search, and model evaluation.
 
 [Experience](#experience) · [Projects](#projects) · [Open source](#open-source) · [Research](#research) · [Résumé](RESUME.md) · [Email](mailto:shanthemach@gmail.com)
 
@@ -10,17 +10,17 @@ Computer science undergraduate (2028). I build offline document tools, search th
 ## Experience
 
 **[ISRO · SDSC SHAR](https://www.isro.gov.in/ISRO_EN/SDSC.html)** · Engineering intern, Sep–Oct 2026  
-Co-developed a Python pipeline to automate post-flight telemetry processing, supported performance analysis, and authored the internship report.
+Co-built a Python pipeline for post-flight telemetry, supported performance analysis, and wrote the internship report.
 
-**Space resource:** [NASA International Space Apps Challenge](https://www.spaceappschallenge.org/), an open-data hackathon for Earth and space projects.
+**Space resource:** [NASA International Space Apps Challenge](https://www.spaceappschallenge.org/) · Open-data hackathon.
 
 ## Projects
 
-- **[PDF Probe](https://github.com/geek007git/PDF-Probe)** · Offline PDF and Word toolkit. The preview includes 28 document operations and OCR in 10 languages. [Releases](https://github.com/geek007git/PDF-Probe/releases)
-- **[Hogyoku](https://github.com/geek007git/Hogyoku-OSS)** · Self-hosted search for PDFs, scans, and images. It cites retrieved evidence and abstains when evidence is missing.
+- **[PDF Probe](https://github.com/geek007git/PDF-Probe)** · Offline PDF and Word toolkit: 28 preview operations, OCR in 10 languages. [Releases](https://github.com/geek007git/PDF-Probe/releases)
+- **[Hogyoku](https://github.com/geek007git/Hogyoku-OSS)** · Self-hosted search for PDFs, scans, and images, with citations and abstention.
 - **[NINA](https://github.com/geek007git/NINA)** · Real-time voice assistant with local Windows actions.
-- **[Energy Demand Forecasting](https://github.com/geek007git/srm-ml)** · Next-hour electricity forecasting, evaluated on a chronological holdout against two baselines.
-- **JanSetu** · Team prototype for turning Hindi and English Telegram voice notes into structured form entries.
+- **[Energy Demand Forecasting](https://github.com/geek007git/srm-ml)** · Next-hour electricity forecasting. Tested on later data against two baselines.
+- **JanSetu** · Team prototype that turns Hindi and English Telegram voice notes into form entries.
 
 <details>
 <summary>PDF Probe screenshots and tests</summary>
@@ -28,7 +28,7 @@ Co-developed a Python pipeline to automate post-flight telemetry processing, sup
 <img src="https://raw.githubusercontent.com/geek007git/PDF-Probe/v0.2.0-rc.5/docs/images/mobile-home.png" width="158" alt="PDF Probe mobile home with file picker and tool catalogue" />
 <img src="https://raw.githubusercontent.com/geek007git/PDF-Probe/v0.2.0-rc.5/docs/images/mobile-ocr-dark.png" width="158" alt="PDF Probe OCR workspace in dark mode" />
 
-[Mobile preview and test notes](https://github.com/geek007git/PDF-Probe/blob/v0.2.0-rc.5/docs/MOBILE-UI.md). The project’s Dec 7 quality notes report 34 unit checks and 25 installed-Chrome browser checks. These aren’t physical-device tests.
+[Mobile preview and test notes](https://github.com/geek007git/PDF-Probe/blob/v0.2.0-rc.5/docs/MOBILE-UI.md). Dec 7: 34 unit checks and 25 Chrome checks. No physical-device tests.
 
 </details>
 
@@ -56,7 +56,7 @@ Co-developed a Python pipeline to automate post-flight telemetry processing, sup
 ## Research
 
 - **VisionRAG** · First-author manuscript on multimodal question answering for academic documents.
-- **[StudentSafetyBench](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs)** · A 50-prompt benchmark for comparing LLM safety configurations. The [offline scorer](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs/tree/research/offline-reproducibility) distinguishes unsafe compliance from unnecessary refusals.
+- **[StudentSafetyBench](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs)** · 50 prompts for comparing LLM safety configurations. The [offline scorer](https://github.com/geek007git/A-Lightweight-Safety-Layer-for-LLMs/tree/research/offline-reproducibility) distinguishes unsafe compliance from unnecessary refusals.
 - **Open-source labs:** [Agentic RAG Systems](https://github.com/geek007git/PROD-RAG-COURSE-by-shan) · [LLM Fine-Tuning & Evaluation](https://github.com/geek007git/fine-tuning-from-zero)
 
 <details>
@@ -82,9 +82,10 @@ Co-developed a Python pipeline to automate post-flight telemetry processing, sup
 <details>
 <summary>Coding assistants and research tools</summary>
 
-I use [Codex](https://openai.com/codex/) and [Claude Code](https://code.claude.com/docs/en/overview) for coding assistance. [OmniRoute](https://github.com/cheaper-inference/OmniRoute) is for model routing, not code generation.
+**Coding:** [Codex](https://openai.com/codex/), [Claude Code](https://code.claude.com/docs/en/overview)  
+**Model routing:** [OmniRoute](https://github.com/cheaper-inference/OmniRoute)
 
-- **Coding agents:** [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/overview) for issue-to-PR workflows · [Cursor](https://cursor.com/product) for agent-assisted editing · [OpenCode](https://opencode.ai/docs/providers/) for comparing model providers.
+- **Other coding tools:** [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/use-copilot-agents/overview) · [Cursor](https://cursor.com/product) · [OpenCode](https://opencode.ai/docs/providers/).
 - **Research &amp; performance:** [OpenTelemetry](https://opentelemetry.io/docs/what-is-opentelemetry/) for request traces · [MLflow](https://mlflow.org/docs/latest/ml/tracking/) for experiment tracking.
 
 </details>
