@@ -10,7 +10,7 @@ I’m a computer science undergraduate (2028) building local-first document tool
 <summary>A line I come back to · One Piece</summary>
 
 > **“I don’t want to go on a boring adventure like that!”**  
-> Monkey D. Luffy · [One Piece, episode 400](https://www.crunchyroll.com/watch/G65VJD3G6/roger-and-rayleigh--the-king-of-the-pirates-and-his-right-hand-man)
+> Monkey D. Luffy · One Piece, episode 400
 
 </details>
 
@@ -48,12 +48,12 @@ I’m a computer science undergraduate (2028) building local-first document tool
 - **Linux kernel:** Submitted the [GNU Make jobserver patch](https://lists.openwall.net/linux-kernel/2026/11/07/445).
 
 > “If we were built like every other company, we would achieve the same thing as every other company.”  
-> Jensen Huang · [U.S. Senate Banking Committee hearing, December 2026](https://www.pcgamer.com/hardware/live/news/live-jensen-huangs-public-committee-hearing-is-today/#:~:text=If%20we%20were%20built%20like%20every%20other%20company)
+> Jensen Huang · U.S. Senate Banking Committee hearing, December 2026
 
 ## Projects
 
 > “And the only way to do great work is to love what you do.”  
-> Steve Jobs · [Stanford commencement, 2005](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)
+> Steve Jobs · Stanford commencement, 2005
 
 ### Project index
 
@@ -83,14 +83,14 @@ I’m a computer science undergraduate (2028) building local-first document tool
 <summary>Project epigraph · Batman Begins</summary>
 
 > **“It’s not who I am underneath… but what I do that defines me.”**  
-> Bruce Wayne / Batman · [Batman Begins, 2005](https://thesuccessfulscreenwriter.com/wp-content/uploads/BATMAN-BEGINS-SCRIPT.pdf#page=137)
+> Bruce Wayne / Batman · Batman Begins, 2005
 
 </details>
 
 ## Research
 
 > “The progressive development of man is vitally dependent on invention.”  
-> Nikola Tesla · [My Inventions, 1919](https://en.wikisource.org/wiki/My_Inventions#I._My_Early_Life.)
+> Nikola Tesla · My Inventions, 1919
 
 ### Papers and benchmarks
 
@@ -164,7 +164,7 @@ I use [Codex](https://openai.com/codex/) and [Claude Code](https://code.claude.c
 ## After Hours
 
 > **“He’s a silent guardian, a watchful protector… a dark knight.”**  
-> Jim Gordon · [The Dark Knight, 2008](https://www.nolanfans.com/library/pdf/thedarkknight-screenplay.pdf#page=141)
+> Jim Gordon · The Dark Knight, 2008
 
 <details>
 <summary>Original lab notes</summary>
