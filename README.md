@@ -17,10 +17,12 @@ Co-built a Python pipeline for post-flight telemetry, supported performance anal
 ## Projects
 
 - **[PDF Probe](https://github.com/geek007git/PDF-Probe)** · Offline PDF and Word toolkit: 28 preview operations, OCR in 10 languages. [Releases](https://github.com/geek007git/PDF-Probe/releases)
-- **[Hogyoku](https://github.com/geek007git/Hogyoku-OSS)** · Self-hosted search for PDFs, scans, and images, with citations and abstention.
+- **[Hogyoku](https://github.com/geek007git/Hogyoku-OSS)** · Self-hosted search for PDFs, scans, and images, with citations, abstention, and an offline preset.
 - **[NINA](https://github.com/geek007git/NINA)** · Real-time voice assistant with local Windows actions.
 - **[Energy Demand Forecasting](https://github.com/geek007git/srm-ml)** · Next-hour electricity forecasting. Tested on later data against two baselines.
 - **JanSetu** · Team prototype that turns Hindi and English Telegram voice notes into form entries.
+
+**Contribute:** [PDF Probe](https://github.com/geek007git/PDF-Probe/blob/main/CONTRIBUTING.md) · [Hogyoku](https://github.com/geek007git/Hogyoku-OSS/blob/main/CONTRIBUTING.md) · [NINA](https://github.com/geek007git/NINA/blob/main/CONTRIBUTING.md)
 
 <details>
 <summary>PDF Probe screenshots and tests</summary>
@@ -45,10 +47,12 @@ Co-built a Python pipeline for post-flight telemetry, supported performance anal
 </p>
 
 - **OmniRoute:** Merged fixes for [provider state on bulk import](https://github.com/cheaper-inference/OmniRoute/pull/12122) and [guardrail logging](https://github.com/cheaper-inference/OmniRoute/pull/12117).
-- **Islet:** Merged work on [fuzzy search ranking](https://github.com/goprocker/Islet/pull/415) and [Codex approvals](https://github.com/goprocker/Islet/pull/154).
+- **Islet:** Merged fixes for [fuzzy search ranking](https://github.com/goprocker/Islet/pull/415) and [desktop bugs](https://github.com/goprocker/Islet/pull/423), shipped in [v2.6.16](https://github.com/goprocker/Islet/releases/tag/v2.6.16). Earlier work added [Codex approvals](https://github.com/goprocker/Islet/pull/154).
 - **NVIDIA Megatron-LM:** Draft PRs [#9937](https://github.com/NVIDIA/Megatron-LM/pull/9937), [#9938](https://github.com/NVIDIA/Megatron-LM/pull/9938), and [#9939](https://github.com/NVIDIA/Megatron-LM/pull/9939).
 - **Kubernetes:** [#144583](https://github.com/kubernetes/kubernetes/pull/144583), closed without merge.
-- **Linux kernel:** Submitted a [GNU Make jobserver patch](https://lists.openwall.net/linux-kernel/2026/11/07/445).
+- **Linux kernel:** Submitted a [GNU Make jobserver patch](https://lists.openwall.net/linux-kernel/2026/11/07/445); upstream acceptance not verified.
+
+Project marks identify upstream projects. They don’t imply employment, affiliation, or endorsement.
 
 > “If we were built like every other company, we would achieve the same thing as every other company.”  
 > Jensen Huang · U.S. Senate Banking Committee hearing, December 2026
